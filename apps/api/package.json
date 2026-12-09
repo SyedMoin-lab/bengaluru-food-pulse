@@ -1,0 +1,13 @@
+{
+  "name": "@bengaluru-food-pulse/api",
+  "private": true,
+  "scripts": {
+    "dev": "go run ./cmd/server",
+    "build": "go build ./...",
+    "test": "go test ./...",
+    "lint": "go vet ./...",
+    "migrate": "go run ./cmd/server migrate",
+    "seed": "go run ./cmd/server seed",
+    "typecheck": "go build ./..."
+  }
+}

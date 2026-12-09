@@ -1,0 +1,17 @@
+{
+  "name": "bengaluru-food-pulse",
+  "private": true,
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "migrate": "turbo run migrate",
+    "seed": "turbo run seed",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "turbo": "2.11.14"
+  }
+}

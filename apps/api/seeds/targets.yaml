@@ -1,0 +1,12 @@
+# Seed targets. Reddit data comes only from the Arctic Shift archive API;
+# nothing is ever requested from reddit.com. Instagram accounts are seeded
+# from restaurants.yaml (verified handles only).
+# region is a path through the region tree.
+- platform: reddit
+  kind: subreddit
+  value: bangalore
+  region: [Bengaluru]
+- platform: reddit
+  kind: subreddit
+  value: bangalorefoodies
+  region: [Bengaluru]

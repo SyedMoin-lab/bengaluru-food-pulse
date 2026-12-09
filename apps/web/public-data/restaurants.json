@@ -1,0 +1,3335 @@
+{
+  "city_mean": 3.508,
+  "counts": {
+    "dropped_no_alias": 6,
+    "duplicates": 1,
+    "injection_suspected": 0,
+    "mentions": 66,
+    "posts_fetched": 1700,
+    "promotional": 2,
+    "read": 65,
+    "restaurants_scored": 4
+  },
+  "generated_at": "2026-12-09T21:09:14.784439Z",
+  "half_life_months": 12,
+  "k": 5,
+  "model": "claude-haiku-5-5",
+  "prompt_sha256": "e2938b2bb5bf6c786ae0c5ad56515646ae845725976734098d03fedc579db322",
+  "restaurants": [
+    {
+      "slug": "the-rameshwaram-cafe",
+      "name": "The Rameshwaram Cafe",
+      "area": "Indiranagar",
+      "category": "cafe",
+      "instagram": "therameshwaramcafe",
+      "website": "https://therameshwaramcafe.org",
+      "result": {
+        "score": 3.67,
+        "low": 3.45,
+        "high": 3.84,
+        "raw": 4.35,
+        "n_eff": 2.1,
+        "mentions": 3,
+        "badge": "low evidence"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": 4.597,
+        "value": 2.5
+      },
+      "mentions": [
+        {
+          "id": "1x295za",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1x295za/",
+          "posted_at": "2026-10-10T07:33:30Z",
+          "snippet": "The Rameshwaram cafe - best place i ever tried for South Indian food Last weekend i visited rameshwaram cafe for rava dosa and ghee masala dosa and my experience is nice 👍",
+          "rating": 5,
+          "overall": 2,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "best place i ever tried for South Indian food",
+              "gloss_en": "best place I ever tried for South Indian food"
+            },
+            "value": null
+          },
+          "evidence_quote": "best place i ever tried for South Indian food",
+          "gloss_en": "best place I ever tried for South Indian food",
+          "flags": {
+            "first_hand": true,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.97,
+            "extraction": 0.85,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.891
+          },
+          "weight": 0.735,
+          "duplicate": false
+        },
+        {
+          "id": "1wwrb8n",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wwrb8n/",
+          "posted_at": "2026-10-03T16:23:36Z",
+          "snippet": "Dosa, idli or vada, what’s the best order at Rameshwaram Cafe?",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.97,
+            "extraction": 0.9,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.88
+          },
+          "weight": 0.23,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1ygnmq1",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1ygnmq1/",
+          "posted_at": "2026-12-09T11:13:52Z",
+          "snippet": "Cousin visiting from Gurgaon. Where do I take him for the Bangalore food experience? My cousin is coming down from Gurgaon and wants to experience Bangalore's food scene. Trying to put together a list that does the city justice. A few places I have in mind: \\- Beyondburg \\- MTR \\- Vidyarthi Bhavan …",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.95,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.999
+          },
+          "weight": 0.228,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1w2c9oo",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w2c9oo/",
+          "posted_at": "2026-08-30T08:50:43Z",
+          "snippet": "Onam Sadhya at Rameshwaram Cafe, Bommasandra Price was around - 550 per person. Some items cost extra while most of it was unlimited Added the items list as a picture. I can accept why Rameshwaram Cafe has that hype now. Went early around 11:30-11:45 am, so found great seating. By the time we left,…",
+          "rating": 3.75,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "South Indian food has its own magic; it's super light and flavourful.",
+              "gloss_en": "South Indian food has its own magic; it's super light and flavourful."
+            },
+            "value": {
+              "score": 0,
+              "quote": "Price was around - 550 per person. Some items cost extra while most of it was unlimited",
+              "gloss_en": "Price was around 550 per person; some items cost extra while most is unlimited."
+            }
+          },
+          "evidence_quote": "I can accept why Rameshwaram Cafe has that hype now.",
+          "gloss_en": "Went to an Onam Sadhya at Rameshwaram Cafe in Bommasandra, priced around 550 per person with some extra items; seating was great early and it filled up by 12:30. The poster says they understand the hype.",
+          "flags": {
+            "first_hand": true,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.55,
+            "extraction": 0.5,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.825
+          },
+          "weight": 0.227,
+          "duplicate": false
+        },
+        {
+          "id": "1wdgu59",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wdgu59/",
+          "posted_at": "2026-09-11T13:48:39Z",
+          "snippet": "At Rameshwaram Cafe right now.. what’s actually worth ordering? First time properly trying the place. I know Rameshwaram gets very mixed opinions here, so skipping the hype/overhyped debate for a minute . What’s your actual go-to order here? Popular or underrated, both welcome. Ordering based on th…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.97,
+            "extraction": 0.9,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.844
+          },
+          "weight": 0.221,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wjlce0",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wjlce0/",
+          "posted_at": "2026-09-18T09:22:24Z",
+          "snippet": "Looking for some good underrated food places in Bangalore \u0026#x200B; Hey, so I'm coming to Bangalore with a few friends for 2 days and wanted to ask for some food recommendations. I've been to Bangalore before and have already tried a lot of the more popular places like Smash Guys, Paris Panini, Pizz…",
+          "rating": 2.5,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 0,
+              "quote": "",
+              "gloss_en": ""
+            },
+            "value": null
+          },
+          "evidence_quote": "Also did Rameshwaram Cafe, Glen's Bakehouse and a bunch of the usual places.",
+          "gloss_en": "The poster has already been to Rameshwaram Cafe.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.9,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.855
+          },
+          "weight": 0.185,
+          "duplicate": false
+        },
+        {
+          "id": "1w2cgoa",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w2cgoa/",
+          "posted_at": "2026-08-30T09:01:39Z",
+          "snippet": "Onam Sadhya at Rameshwaram Cafe, Bommasandra [deleted]",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.5,
+            "first_hand": 0.5,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.825
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        },
+        {
+          "id": "1w2chzj",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w2chzj/",
+          "posted_at": "2026-08-30T09:03:47Z",
+          "snippet": "Onam Sadhya at Rameshwaram Cafe, Bommasandra Price was around - 550 per person. Some items cost extra while most of it was unlimited Added the items list as a picture. I can accept why Rameshwaram Cafe has that hype now. Went early around 11:30-11:45 am, so found great seating. By the time we left,…",
+          "rating": null,
+          "overall": null,
+          "aspects": null,
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": null,
+          "factors": {
+            "resolution": 1,
+            "extraction": 0,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 0,
+            "author_cap": 0.5,
+            "recency": 0.825
+          },
+          "weight": 0,
+          "excluded": "copy of an earlier post",
+          "duplicate": true
+        },
+        {
+          "id": "1xdz5rk",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xdz5rk/",
+          "posted_at": "2026-10-24T04:25:08Z",
+          "snippet": "Food Recommendations Hey guys I’ll be coming to Christ uni main campus for some event of theirs. I’m not from blr. Can you’ll tell me some really good food recommendations near the campus like the dosas which you get in Rameshwaram or the ones like Bangalore cafe in JP nagar. I know that there’s a …",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.915
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "meghana-foods",
+      "name": "Meghana Foods",
+      "area": "Koramangala",
+      "category": "restaurant",
+      "instagram": "meghana.foods",
+      "website": "https://www.meghanafoods.in",
+      "result": {
+        "score": 3.61,
+        "low": 3.43,
+        "high": 3.77,
+        "raw": 4.1,
+        "n_eff": 3.6,
+        "mentions": 5,
+        "badge": "low evidence"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": 5,
+        "service": null,
+        "taste": 4.105,
+        "value": 5
+      },
+      "mentions": [
+        {
+          "id": "1w8vqcb",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w8vqcb/",
+          "posted_at": "2026-09-06T13:07:05Z",
+          "snippet": "Affordable restaurants for family dinner in ORR My parents are visiting, and I'd love to take them to some good North Indian spots since they're not really into pizza or pasta for dinner. They also prefer places without bars attached. Any recommendations around ORR/Sarjapur for spicy, flavorful non…",
+          "rating": 5,
+          "overall": 2,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": {
+              "score": 2,
+              "quote": "we absolutely loved Meghana!",
+              "gloss_en": "we absolutely loved Meghana"
+            },
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "Their chicken biryani, mutton curry, and chicken kebab starters were all amazing",
+              "gloss_en": "their chicken biryani, mutton curry, and chicken kebab starters were all amazing"
+            },
+            "value": {
+              "score": 2,
+              "quote": "the bill was under 2k for three of us",
+              "gloss_en": "the bill was under 2k for three of us"
+            }
+          },
+          "evidence_quote": "we absolutely loved Meghana!",
+          "gloss_en": "we absolutely loved Meghana!",
+          "flags": {
+            "first_hand": true,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.582,
+            "extraction": 0.95,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.836
+          },
+          "weight": 0.462,
+          "duplicate": false
+        },
+        {
+          "id": "1x9s3vo",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1x9s3vo/",
+          "posted_at": "2026-10-19T09:18:18Z",
+          "snippet": "Any other good chicken biryani place in banglore except for Meghana Meghana foods was awesome Want to try other than it",
+          "rating": 5,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "Meghana foods was awesome",
+              "gloss_en": "Meghana Foods was awesome"
+            },
+            "value": null
+          },
+          "evidence_quote": "Meghana foods was awesome",
+          "gloss_en": "Meghana Foods was awesome. Asks for other good chicken biryani places in Bangalore besides Meghana.",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.95,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.907
+          },
+          "weight": 0.207,
+          "duplicate": false
+        },
+        {
+          "id": "1wi0nl6",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wi0nl6/",
+          "posted_at": "2026-09-16T15:36:19Z",
+          "snippet": "Suggest some amazing Biryani places I want to try some good Chicken Biryani, suggest good places other than Meghana's biryani. I'm looking in areas like RR Nagar, JP Nagar, Banashankari, Jayanagar. Budget would be under 500",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.9,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.852
+          },
+          "weight": 0.196,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wifrj3",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wifrj3/",
+          "posted_at": "2026-09-17T01:13:58Z",
+          "snippet": "Looking for suggestion which biryani/fried chicken is worth I have 3 options. So I have never tried popeyes, manis dum biryani or any other such other than meghanas 4 years ago. wanted to know which biryani is worth it or fried chicken in bangalore + I would like outlet recommendations as well. I l…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.95,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.853
+          },
+          "weight": 0.194,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1xw24mn",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xw24mn/",
+          "posted_at": "2026-11-14T13:14:08Z",
+          "snippet": "Staying in Rajajinagar- Best Donne Biryani options with Medium spice Hey everyone, I recently moved to Bangalore and I'm currently staying in Rajajinagar. I want to try out authentic nati style Donne Biryani So far, the only biryani I’ve had here is Meghana, and honestly, it wasn't really my thing.…",
+          "rating": 1.25,
+          "overall": -1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": -1,
+              "quote": "So far, the only biryani I've had here is Meghana, and honestly, it wasn't really my thing.",
+              "gloss_en": "So far, the only biryani I've had here is Meghana, and honestly, it wasn't really my thing."
+            },
+            "value": null
+          },
+          "evidence_quote": "So far, the only biryani I've had here is Meghana, and honestly, it wasn't really my thing.",
+          "gloss_en": "So far, the only biryani I've had here is Meghana, and honestly, it wasn't really my thing.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.953
+          },
+          "weight": 0.139,
+          "duplicate": false
+        },
+        {
+          "id": "1y61sgr",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1y61sgr/",
+          "posted_at": "2026-11-26T13:55:50Z",
+          "snippet": "Veg Biriyani Reco’s pleasee Hi, expecting some pulao comments, but can i know where i can expect some crazy Veg/Paneer Biriyani in Bangalore. I’ve tried Meghana, Thalairaj and RNR. Just wanted to try few other options. There are no budget restrictions. Will be visiting there next week.",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.975
+          },
+          "weight": 0.134,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wwnfcb",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wwnfcb/",
+          "posted_at": "2026-10-03T13:35:03Z",
+          "snippet": "Suggest me Best Andhra 🍗 Biryani in Whitefield Have tried Meghana and it's my goto place for biryani. Want to explore other restaurants that serve authentic ones. Budget not a constraint.",
+          "rating": 5,
+          "overall": 2,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "Have tried Meghana and it's my goto place for biryani.",
+              "gloss_en": "Meghana is my go-to place for biryani."
+            },
+            "value": null
+          },
+          "evidence_quote": "Have tried Meghana and it's my goto place for biryani.",
+          "gloss_en": "Meghana is my go-to place for biryani.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.88
+          },
+          "weight": 0.128,
+          "duplicate": false
+        },
+        {
+          "id": "1yghy1z",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1yghy1z/",
+          "posted_at": "2026-12-09T05:01:39Z",
+          "snippet": "Hyderabadi Mutton Biryani Where can I order in good hyderabadi mutton biryani from? specially near rr nagar!!! is potful good? or should i stick to meghana?",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.51,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.999
+          },
+          "weight": 0.122,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1w6vz79",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w6vz79/",
+          "posted_at": "2026-09-04T06:05:02Z",
+          "snippet": "Biryani recommendations please! 🥹 \u0026#x200B; Hey guys! I’ve been craving some really good biryani lately and would love some recommendations! I’m looking for non-veg biryani, preferably somewhere that’s easy to reach by Namma Metro (a short walk/auto ride from the station is totally fine). Please ski…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.832
+          },
+          "weight": 0.121,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1vspz5w",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1vspz5w/",
+          "posted_at": "2026-08-19T15:39:32Z",
+          "snippet": "Best prawn biryani in Bangalore I’ve only had prawn biryani at Meghana in Sarjapur Road. I found it very interesting, but too few prawns and a lot of rice. What is the best prawn biryani as per you and why? I tried searching in the subreddit but no answers to my question.",
+          "rating": 1.25,
+          "overall": -1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": -1,
+              "quote": "too few prawns and a lot of rice",
+              "gloss_en": "Too few prawns and a lot of rice"
+            },
+            "value": null
+          },
+          "evidence_quote": "I found it very interesting, but too few prawns and a lot of rice.",
+          "gloss_en": "The poster tried Meghana's prawn biryani on Sarjapur Road, found it interesting but had too few prawns and too much rice, and asks which prawn biryani is best.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.808
+          },
+          "weight": 0.111,
+          "duplicate": false
+        },
+        {
+          "id": "1wutidg",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wutidg/",
+          "posted_at": "2026-10-01T07:55:47Z",
+          "snippet": "Need recommendations Folks I need your recommendation for food places! These are the places I have already visited (cafes to restaurants): 1. Pizza 4Ps 2. Aago Momo 3. Cafe Anama 4. Meghana Foods 5. Vidhyarthi Bhavan 6. Maffei Kitchen 7. Corner House 8. Mathuradhaa tikki Golgappe 9. Natraj Chole 10…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.6,
+            "extraction": 0.7,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.876
+          },
+          "weight": 0.11,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wo6p8i",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wo6p8i/",
+          "posted_at": "2026-09-23T13:55:33Z",
+          "snippet": "Need suggestions for a good biryani near manyata tech park Thanks for the suggestions and help. With a budget below 500. Chicken and mutton biryanis are preferred additionally, Hyderabadi dum or biryanis with gravy peicies are preferred. Tried popular ones like meghana, nadhana palace, nagarjuna an…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.7,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.863
+          },
+          "weight": 0.098,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wtirkn",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wtirkn/",
+          "posted_at": "2026-09-29T18:56:28Z",
+          "snippet": "Non veg recommendations pls Our company gives ₹550 per on Wednesday to order food online, but I keep ending up spending on Meghana or very generic restaurants in Bangalore. I wanted to try something new this week. Please put me on to suggestions for non veg-preferred near by koramangla",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.874
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "corner-house",
+      "name": "Corner House",
+      "area": "Residency Road",
+      "category": "dessert",
+      "instagram": "cornerhouseicecreams",
+      "website": "https://www.cornerhouseicecreams.com",
+      "result": {
+        "score": 3.52,
+        "low": 3.44,
+        "high": 3.59,
+        "raw": 3.56,
+        "n_eff": 3.57,
+        "mentions": 5,
+        "badge": "low evidence"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": 1.25,
+        "quality": null,
+        "service": null,
+        "taste": 4.434,
+        "value": 3.75
+      },
+      "mentions": [
+        {
+          "id": "1wnuf0u",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wnuf0u/",
+          "posted_at": "2026-09-23T03:09:35Z",
+          "snippet": "DBC from corner house , hsr layout I got DBC yesterday from corner house and it was quite melted so I thought of having it today and yes it tasted so better man..the cocoa flavour of the liquid chocolate and soft brownies and crunch from peanuts adding to this is the sweetness from the vanilla icec…",
+          "rating": 3.333,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": {
+              "score": -1,
+              "quote": "I got DBC yesterday from corner house and it was quite melted",
+              "gloss_en": "yesterday's one was quite melted"
+            },
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "it tasted so better man..the cocoa flavour of the liquid chocolate and soft brownies",
+              "gloss_en": "it tasted so better, cocoa flavour, soft brownies, crunch from peanuts, sweet vanilla ice cream"
+            },
+            "value": {
+              "score": 1,
+              "quote": "but one DBC fills up 2 ppl fs yummmyy... It costed me around 250rs but it's worth having once in a while",
+              "gloss_en": "one DBC fills up 2 people, costs around 250 rs, worth having once in a while"
+            }
+          },
+          "evidence_quote": "it tasted so better man..the cocoa flavour of the liquid chocolate and soft brownies",
+          "gloss_en": "The poster got a DBC from Corner House, found it melted the first day, and on the next day found it tasted much better, with cocoa chocolate, soft brownies and vanilla ice cream. It is filling for two and costs about 250 rupees, but is worth having once in a while.",
+          "flags": {
+            "first_hand": true,
+            "is_question": false,
+            "language": "mixed",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": true
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.85,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.863
+          },
+          "weight": 0.396,
+          "duplicate": false
+        },
+        {
+          "id": "1wwna9s",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wwna9s/",
+          "posted_at": "2026-10-03T13:28:36Z",
+          "snippet": "Guys, skip Zomato and check Ownly before ordering — the price difference is WILD 😭 I was randomly scrolling through Ownly, Zomato and Swiggy and decided to compare a few restaurants… and some of the price differences genuinely shocked me. For example, in Laban story’s **SalanKatiya (small)** is ₹24…",
+          "rating": 3.75,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": {
+              "score": 1,
+              "quote": "Corner House, for example, has pretty much the same menu price on Zomato, and with the offers/coupons, Zomato can actually be worth it.",
+              "gloss_en": "Corner House has pretty much the same menu price on Zomato; with offers, Zomato can actually be worth it."
+            }
+          },
+          "evidence_quote": "Corner House, for example, has pretty much the same menu price on Zomato, and with the offers/coupons, Zomato can actually be worth it.",
+          "gloss_en": "Corner House has pretty much the same menu price on Zomato, and with the offers/coupons, Zomato can actually be worth it.",
+          "flags": {
+            "first_hand": false,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.8,
+            "first_hand": 0.5,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.88
+          },
+          "weight": 0.19,
+          "duplicate": false
+        },
+        {
+          "id": "1x5kzsw",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1x5kzsw/",
+          "posted_at": "2026-10-14T07:33:12Z",
+          "snippet": "CORNER HOUSE- DBC. Is it worth the hype? I personally love the death by chocolate sundae from corner house. But all my friends seem to find it really overrated and think there are better options. HELP ME SETTLE THIS ONCE AND FOR ALL",
+          "rating": 5,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "I personally love the death by chocolate sundae from corner house",
+              "gloss_en": "I personally love the death by chocolate sundae from corner house"
+            },
+            "value": null
+          },
+          "evidence_quote": "I personally love the death by chocolate sundae from corner house.",
+          "gloss_en": "I personally love the death by chocolate sundae from corner house.",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.898
+          },
+          "weight": 0.123,
+          "duplicate": false
+        },
+        {
+          "id": "1wutidg",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wutidg/",
+          "posted_at": "2026-10-01T07:55:47Z",
+          "snippet": "Need recommendations Folks I need your recommendation for food places! These are the places I have already visited (cafes to restaurants): 1. Pizza 4Ps 2. Aago Momo 3. Cafe Anama 4. Meghana Foods 5. Vidhyarthi Bhavan 6. Maffei Kitchen 7. Corner House 8. Mathuradhaa tikki Golgappe 9. Natraj Chole 10…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.876
+          },
+          "weight": 0.121,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1xdz5rk",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xdz5rk/",
+          "posted_at": "2026-10-24T04:25:08Z",
+          "snippet": "Food Recommendations Hey guys I’ll be coming to Christ uni main campus for some event of theirs. I’m not from blr. Can you’ll tell me some really good food recommendations near the campus like the dosas which you get in Rameshwaram or the ones like Bangalore cafe in JP nagar. I know that there’s a …",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.915
+          },
+          "weight": 0.119,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wjlce0",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wjlce0/",
+          "posted_at": "2026-09-18T09:22:24Z",
+          "snippet": "Looking for some good underrated food places in Bangalore \u0026#x200B; Hey, so I'm coming to Bangalore with a few friends for 2 days and wanted to ask for some food recommendations. I've been to Bangalore before and have already tried a lot of the more popular places like Smash Guys, Paris Panini, Pizz…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.855
+          },
+          "weight": 0.111,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1w55hob",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w55hob/",
+          "posted_at": "2026-09-02T09:31:21Z",
+          "snippet": "Had the tiramisu at Amintiri... Disappointed. Any recs? So I just had the tiramisu at Amintiri, i was impressed by their description but it was a disappointment. Too sweet , barely any coffee flavour. Dense cream too, possibly set using gelatin, probably a lil too much. Says it has rum but again, c…",
+          "rating": 1.25,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": -1,
+              "quote": "Too sweet , barely any coffee flavour. Dense cream too, possibly set using gelatin",
+              "gloss_en": "Too sweet, barely any coffee flavour, dense cream, rum barely tasted"
+            },
+            "value": null
+          },
+          "evidence_quote": "I've tried kopitiam lah, pizza 4ps, chianti, corner house, dolci , si nonnas",
+          "gloss_en": "Lists Corner House among tiramisu places they have tried, with no opinion given about it",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.829
+          },
+          "weight": 0.107,
+          "duplicate": false
+        },
+        {
+          "id": "1xl92is",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xl92is/",
+          "posted_at": "2026-11-01T17:33:25Z",
+          "snippet": "Food Recommendation [Veg,Student] I am a student from telangana who came gere for studying enginering My end semester will be over by then end of November and I am looking forward to explore foods of banglore I live in Yelahanka and would love to hear suggestions from locals to try places in banglo…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.48,
+            "extraction": 0.7,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.93
+          },
+          "weight": 0.094,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1w8c9qv",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w8c9qv/",
+          "posted_at": "2026-09-05T20:55:01Z",
+          "snippet": "Hot take: Chocolate Truffle \u003e DBC 👀 If you’re at Corner House, 9th Block, Jayanagar, definitely try their Chocolate Truffle. Easily one of the most underrated things on the menu IMO. Price: ₹210 Location: Corner House, 9th Block, Jayanagar, Bengaluru Seriously underrated and SO good.",
+          "rating": 5,
+          "overall": 2,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "Easily one of the most underrated things on the menu IMO.",
+              "gloss_en": "Chocolate Truffle is one of the most underrated things on the menu, really good"
+            },
+            "value": null
+          },
+          "evidence_quote": "Seriously underrated and SO good.",
+          "gloss_en": "Chocolate Truffle at Corner House is one of the most underrated menu items and is very good.",
+          "flags": {
+            "first_hand": false,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.33,
+            "extraction": 0.6,
+            "first_hand": 0.5,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.835
+          },
+          "weight": 0.083,
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "truffles",
+      "name": "Truffles",
+      "area": "St Mark's Road",
+      "category": "restaurant",
+      "instagram": "truffles.in",
+      "website": "https://truffles.co.in",
+      "result": {
+        "score": 3.39,
+        "low": 3.26,
+        "high": 3.51,
+        "raw": 2.27,
+        "n_eff": 3.99,
+        "mentions": 4,
+        "badge": "low evidence"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": 0,
+        "quality": null,
+        "service": null,
+        "taste": 1.765,
+        "value": 3.75
+      },
+      "mentions": [
+        {
+          "id": "1y9w2dc",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1y9w2dc/",
+          "posted_at": "2026-12-01T06:29:31Z",
+          "snippet": "Chicken Strogonoff at Truffles - Yumm. Any recipe for the white sauce they use ? Loved the chicken strogonoff at Truffles. It is not ther conventional strogonoff - but the white sauce was good. Any details on the white sauce ? Pic: Google.",
+          "rating": 5,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "Loved the chicken strogonoff at Truffles. It is not ther conventional strogonoff - but the white sauce was good.",
+              "gloss_en": "Loved the chicken stroganoff at Truffles... the white sauce was good."
+            },
+            "value": null
+          },
+          "evidence_quote": "Loved the chicken strogonoff at Truffles. It is not ther conventional strogonoff - but the white sauce was good.",
+          "gloss_en": "Loved the chicken stroganoff at Truffles. It is not the conventional stroganoff - but the white sauce was good.",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.984
+          },
+          "weight": 0.143,
+          "duplicate": false
+        },
+        {
+          "id": "1ygn4dn",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1ygn4dn/",
+          "posted_at": "2026-12-09T10:41:22Z",
+          "snippet": "Restaurant/Restobar suggestions for a post-exam lunch with friends? Hey everyone! My friends (6-8 people) are planning to go out for lunch tomorrow to celebrate being done with exams, and are looking for some good restaurant/restobar recommendations in Bangalore. A few things we're looking for: * B…",
+          "rating": 3.75,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": {
+              "score": 1,
+              "quote": "Around the same range as Truffles. It's been our usual go-to because one main course per person is generally filling enough without burning a hole in our pockets.",
+              "gloss_en": "Budget around the same range as Truffles; one main course per person is generally filling enough without burning a hole in pockets."
+            }
+          },
+          "evidence_quote": "It's been our usual go-to because one main course per person is generally filling enough without burning a hole in our pockets.",
+          "gloss_en": "The poster's group uses Truffles as their usual go-to because one main course per person is filling enough without costing too much; they are asking for similarly priced alternatives.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.999
+          },
+          "weight": 0.138,
+          "duplicate": false
+        },
+        {
+          "id": "1wbjjt3",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wbjjt3/",
+          "posted_at": "2026-09-09T11:59:36Z",
+          "snippet": "why did truffles change their egg mayo idk if this is a niche problem but i used to order the tandoori burger from truffles quite often mainly bc i loved that egg mayo so much. but the past few times ive ordered it tastes so sour and the color is different. and its change across all outlets i order…",
+          "rating": 0,
+          "overall": -1,
+          "aspects": {
+            "ambience": null,
+            "consistency": {
+              "score": -2,
+              "quote": "tastes so sour and the color is different. and its change across all outlets",
+              "gloss_en": "The egg mayo tastes so sour and the color is different, and this change is across all outlets"
+            },
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": -2,
+              "quote": "tastes so sour and the color is different",
+              "gloss_en": "The egg mayo tastes so sour and the color is different now"
+            },
+            "value": null
+          },
+          "evidence_quote": "tastes so sour and the color is different",
+          "gloss_en": "The poster used to love Truffles' egg mayo but recent orders tasted very sour and looked different, at all outlets, and they are asking if it will come back.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.582,
+            "extraction": 0.9,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.841
+          },
+          "weight": 0.132,
+          "duplicate": false
+        },
+        {
+          "id": "1w3e8gt",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w3e8gt/",
+          "posted_at": "2026-08-31T13:43:40Z",
+          "snippet": "Why does the chicken alfredo taste so bland Hey, So i tried Truffles’ chicken mushroom alfredo pasta after seeing the hype on Instagram and other places where by the looks it is pretty good but tastes so so bland I couldn’t even finish this plate sorry. Can you guys recommend what to get in Truffle…",
+          "rating": 0,
+          "overall": -1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": -2,
+              "quote": "chicken mushroom alfredo pasta but tastes so so bland",
+              "gloss_en": "the chicken mushroom alfredo pasta tastes so bland"
+            },
+            "value": null
+          },
+          "evidence_quote": "tastes so so bland I couldn’t even finish this plate sorry",
+          "gloss_en": "The poster found the chicken mushroom alfredo pasta at Truffles very bland and couldn't finish it, and asks for dish recommendations.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.582,
+            "extraction": 0.9,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.827
+          },
+          "weight": 0.13,
+          "duplicate": false
+        },
+        {
+          "id": "1wutidg",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wutidg/",
+          "posted_at": "2026-10-01T07:55:47Z",
+          "snippet": "Need recommendations Folks I need your recommendation for food places! These are the places I have already visited (cafes to restaurants): 1. Pizza 4Ps 2. Aago Momo 3. Cafe Anama 4. Meghana Foods 5. Vidhyarthi Bhavan 6. Maffei Kitchen 7. Corner House 8. Mathuradhaa tikki Golgappe 9. Natraj Chole 10…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.876
+          },
+          "weight": 0.127,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wjlce0",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wjlce0/",
+          "posted_at": "2026-09-18T09:22:24Z",
+          "snippet": "Looking for some good underrated food places in Bangalore \u0026#x200B; Hey, so I'm coming to Bangalore with a few friends for 2 days and wanted to ask for some food recommendations. I've been to Bangalore before and have already tried a lot of the more popular places like Smash Guys, Paris Panini, Pizz…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.855
+          },
+          "weight": 0.111,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wsl6y4",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wsl6y4/",
+          "posted_at": "2026-09-28T17:37:00Z",
+          "snippet": "Si Nonna - Panuozzo - Premium Belgian Roasted Pork Bacon Recently added another \"go-to\" item to my online food orders. As someone who rarely orders pizzas online when ordering for myself (too big to finish), I tried out this sandwich and absolutely loved it - the portion size, taste and quality. As…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.8,
+            "first_hand": 0.5,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.872
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        },
+        {
+          "id": "1xfp4il",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xfp4il/",
+          "posted_at": "2026-10-26T06:21:03Z",
+          "snippet": "Diwali gifting, sorted! 🪔✨ Custom hampers by Gourmet Creations!!!!!!! 🪔 Diwali orders are open! ❤️✨ Gourmet mithai, decadent truffles \u0026 festive hampers 🎁 ✨ Choose a signature hamper or customise your own! 🪔 Mix, match \u0026 make it yours. 🚚 1-day delivery available across Bangalore! 📍 Based in Whitefie…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": false,
+            "language": "mixed",
+            "promo_reason": "Diwali gifting ad from Gourmet Creations, a mithai and hamper seller based in Whitefield, with prices, WhatsApp order numbers and a DM call to action.",
+            "promotional": true,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.95,
+            "first_hand": 0.5,
+            "promo": 0.1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.919
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "toit",
+      "name": "Toit",
+      "area": "Indiranagar",
+      "category": "pub",
+      "instagram": "toitbeerco",
+      "website": "https://www.toit.in",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 1.99,
+        "mentions": 2,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": 1.25,
+        "taste": 3.75,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1wguum6",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wguum6/",
+          "posted_at": "2026-09-15T08:52:09Z",
+          "snippet": "Do you think Pizza 4Ps and Toit just play around with us? Whenever I’ve visited these places, they keep saying waiting for 1+ hour etc. But when you actually wait, you get a seat pretty quickly. And the interesting part is when I peek into the ambience, there are SO MANY empty tables!! What is even…",
+          "rating": 1.25,
+          "overall": -1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": {
+              "score": -1,
+              "quote": "they keep saying waiting for 1+ hour etc. But when you actually wait, you get a seat pretty quickly.",
+              "gloss_en": "Whenever I've visited these places they keep saying waiting for 1+ hour, but when you actually wait you get a seat pretty quickly."
+            },
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "they keep saying waiting for 1+ hour etc. But when you actually wait, you get a seat pretty quickly.",
+          "gloss_en": "Do you think Pizza 4Ps and Toit just play around with us? They claim a 1+ hour wait, but you get a seat quickly, and there are many empty tables.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.85
+          },
+          "weight": 0.116,
+          "duplicate": false
+        },
+        {
+          "id": "1wf3x2j",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wf3x2j/",
+          "posted_at": "2026-09-13T10:20:11Z",
+          "snippet": "Beer night at Toit Went to Toit solo last night. Thought it’d be quiet since it’s a long weekend, but it was pretty packed, got a table after waiting for an hour. Went ahead with my favs - Nitro Stout(325), Coffee Cocoa Porter (350) and IPA(325), with some baked nachos chicken (446). Anything else …",
+          "rating": 2.5,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": {
+              "score": -1,
+              "quote": "got a table after waiting for an hour",
+              "gloss_en": "got a table after waiting for an hour"
+            },
+            "taste": {
+              "score": 1,
+              "quote": "my favs - Nitro Stout(325), Coffee Cocoa Porter (350) and IPA(325), with some baked nachos chicken (446)",
+              "gloss_en": "my favourites: Nitro Stout, Coffee Cocoa Porter, IPA, and baked nachos chicken"
+            },
+            "value": null
+          },
+          "evidence_quote": "Went ahead with my favs - Nitro Stout(325), Coffee Cocoa Porter (350) and IPA(325)",
+          "gloss_en": "Went solo to Toit on a long weekend night, waited an hour for a table, and ordered favourite beers and baked nachos chicken, asking for other food or drink suggestions.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.582,
+            "extraction": 0.7,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.847
+          },
+          "weight": 0.104,
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "nagarjuna",
+      "name": "Nagarjuna",
+      "area": "Residency Road",
+      "category": "restaurant",
+      "website": "https://www.nagarjunarestaurants.com",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 1.41,
+        "mentions": 2,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": 1.25,
+        "service": null,
+        "taste": 0,
+        "value": 1.695
+      },
+      "mentions": [
+        {
+          "id": "1w8vqcb",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w8vqcb/",
+          "posted_at": "2026-09-06T13:07:05Z",
+          "snippet": "Affordable restaurants for family dinner in ORR My parents are visiting, and I'd love to take them to some good North Indian spots since they're not really into pizza or pasta for dinner. They also prefer places without bars attached. Any recommendations around ORR/Sarjapur for spicy, flavorful non…",
+          "rating": 0.833,
+          "overall": -2,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": {
+              "score": -1,
+              "quote": "honestly, it was a letdown despite all the hype",
+              "gloss_en": "honestly, it was a letdown despite all the hype"
+            },
+            "service": null,
+            "taste": {
+              "score": -2,
+              "quote": "The chicken curry had a coconut base we didn't like, and the mutton biryani was pretty bland",
+              "gloss_en": "the chicken curry had a coconut base we didn't like, and the mutton biryani was pretty bland"
+            },
+            "value": {
+              "score": -1,
+              "quote": "plus the portions felt small",
+              "gloss_en": "the portions felt small"
+            }
+          },
+          "evidence_quote": "honestly, it was a letdown despite all the hype",
+          "gloss_en": "Tried Nagarjuna in Sarjapur and it was a letdown: the chicken curry's coconut base was disliked, the mutton biryani was bland, and portions felt small.",
+          "flags": {
+            "first_hand": true,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.9,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.836
+          },
+          "weight": 0.429,
+          "duplicate": false
+        },
+        {
+          "id": "1w6vz79",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w6vz79/",
+          "posted_at": "2026-09-04T06:05:02Z",
+          "snippet": "Biryani recommendations please! 🥹 \u0026#x200B; Hey guys! I’ve been craving some really good biryani lately and would love some recommendations! I’m looking for non-veg biryani, preferably somewhere that’s easy to reach by Namma Metro (a short walk/auto ride from the station is totally fine). Please ski…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.9,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.832
+          },
+          "weight": 0.121,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wutidg",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wutidg/",
+          "posted_at": "2026-10-01T07:55:47Z",
+          "snippet": "Need recommendations Folks I need your recommendation for food places! These are the places I have already visited (cafes to restaurants): 1. Pizza 4Ps 2. Aago Momo 3. Cafe Anama 4. Meghana Foods 5. Vidhyarthi Bhavan 6. Maffei Kitchen 7. Corner House 8. Mathuradhaa tikki Golgappe 9. Natraj Chole 10…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.876
+          },
+          "weight": 0.121,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wo6p8i",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wo6p8i/",
+          "posted_at": "2026-09-23T13:55:33Z",
+          "snippet": "Need suggestions for a good biryani near manyata tech park Thanks for the suggestions and help. With a budget below 500. Chicken and mutton biryanis are preferred additionally, Hyderabadi dum or biryanis with gravy peicies are preferred. Tried popular ones like meghana, nadhana palace, nagarjuna an…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.7,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.863
+          },
+          "weight": 0.098,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1w0l4ce",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1w0l4ce/",
+          "posted_at": "2026-08-28T08:52:59Z",
+          "snippet": "Why is Onam Sadya so expensive? Most restaurants are charging 1.5k to 2k! Is it because it's only served during Onam and other festivities? On the other note : Halli Mane Mango meal, Nagarjuna all these offer meals on Banana leaf and costs less than 500. Recommendations for any budget friendly plac…",
+          "rating": 3.75,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": {
+              "score": 1,
+              "quote": "Halli Mane Mango meal, Nagarjuna all these offer meals on Banana leaf and costs less than 500.",
+              "gloss_en": ""
+            }
+          },
+          "evidence_quote": "Halli Mane Mango meal, Nagarjuna all these offer meals on Banana leaf and costs less than 500.",
+          "gloss_en": "Halli Mane, Mango meal, Nagarjuna and others serve banana-leaf meals for under 500.",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.7,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.822
+          },
+          "weight": 0.093,
+          "duplicate": false
+        },
+        {
+          "id": "1xkymxu",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xkymxu/",
+          "posted_at": "2026-11-01T09:17:39Z",
+          "snippet": "Food exploration week 1 I am trying various food places in Bengaluru, thought to share my reviews here. **Sevadhi sweets \u0026 savouries** (beside nagarjuna mahadevapura) Tried - Punugulu - ⭐️⭐️⭐️⭐️⭐️ Mirchi bajji - ⭐️⭐️ (thick coating of batter which made it feel like under cooked) Gulab jamun - ⭐️⭐️⭐…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.9,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.93
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        },
+        {
+          "id": "1xkz9ye",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xkz9ye/",
+          "posted_at": "2026-11-01T09:59:16Z",
+          "snippet": "Food exploration week 1 I am trying various food places in Bengaluru, thought to share my reviews here. Sevadhi sweets \u0026 savouries (beside nagarjuna mahadevapura) (costs around 200 per person) Tried - Punugulu - ⭐️⭐️⭐️⭐️⭐️ Mirchi bajji - ⭐️⭐️ (thick coating of batter which made it feel like under c…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.9,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 0.5,
+            "recency": 0.93
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "ctr-shri-sagar",
+      "name": "CTR (Shri Sagar)",
+      "area": "Malleshwaram",
+      "category": "restaurant",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 1,
+        "mentions": 1,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": 5,
+        "value": 1.25
+      },
+      "mentions": [
+        {
+          "id": "1xjfff5",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xjfff5/",
+          "posted_at": "2026-10-30T13:30:00Z",
+          "snippet": "The OG CTR Last weekend called for a little stroll around Cubbon Park. The post-rain chill, a craving for hot, crispy dosas and a good cup of coffee… naturally, had to make a stop at the OG CTR(Chikkanna Tiffin Room) in Cubbonpet. Some cravings just know the way! ☕️ Tried their Mini Masala Dose (₹9…",
+          "rating": 3.125,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "The outer layer was perfectly crisp and crunchy, while the layers inside were soft, light and fluffy.",
+              "gloss_en": "The outer layer was perfectly crisp and crunchy, inside soft, light and fluffy; the palya and chutney were spot on."
+            },
+            "value": {
+              "score": -1,
+              "quote": "Though the name says mini, the price doesn't quite do justice to the portion!",
+              "gloss_en": "The name says mini but the price doesn't do justice to the portion."
+            }
+          },
+          "evidence_quote": "The outer layer was perfectly crisp and crunchy, while the layers inside were soft, light and fluffy.",
+          "gloss_en": "The poster visited the OG CTR in Cubbonpet and rated its Mini Masala Dose 9/10 for crisp, fluffy texture, though they found the portion small for the price.",
+          "flags": {
+            "first_hand": true,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.51,
+            "extraction": 0.8,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 0.5,
+            "recency": 0.926
+          },
+          "weight": 0.189,
+          "duplicate": false
+        },
+        {
+          "id": "1xl92is",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xl92is/",
+          "posted_at": "2026-11-01T17:33:25Z",
+          "snippet": "Food Recommendation [Veg,Student] I am a student from telangana who came gere for studying enginering My end semester will be over by then end of November and I am looking forward to explore foods of banglore I live in Yelahanka and would love to hear suggestions from locals to try places in banglo…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.42,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.93
+          },
+          "weight": 0.094,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1vzkvit",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1vzkvit/",
+          "posted_at": "2026-08-27T05:20:55Z",
+          "snippet": "Clean 4-hour Sunday morning food \u0026 heritage trail in Malleshwaram Hey r/bangalore, If you’re taking visiting friends or out-of-town guests around this Sunday, here’s an easy, low-traffic morning route: 7:45 AM: Benne Masala Dosa + filter coffee at CTR (reach by 8:15 AM to skip the queue). 9:00 AM: …",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "Benne Masala Dosa + filter coffee at CTR (reach by 8:15 AM to skip the queue).",
+          "gloss_en": "Recommends having Benne Masala Dosa and filter coffee at CTR, arriving early to skip the queue, as part of an itinerary.",
+          "flags": {
+            "first_hand": false,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "Poster advertises a private local host service in their profile for curated Sunday trails.",
+            "promotional": true,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.8,
+            "first_hand": 0.5,
+            "promo": 0.1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.82
+          },
+          "weight": 0.019,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1xjeslw",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xjeslw/",
+          "posted_at": "2026-10-30T13:02:49Z",
+          "snippet": "The OG CTR Chikkanna tiffin room Cubbonpete is the best dosa, yes? No? Why",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.5,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.926
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "brahmin-s-coffee-bar",
+      "name": "Brahmin's Coffee Bar",
+      "area": "Basavanagudi",
+      "category": "cafe",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 1,
+        "mentions": 1,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": 5,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1xgmljc",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xgmljc/",
+          "posted_at": "2026-10-27T08:05:50Z",
+          "snippet": "Good Food Places in Bangalore That Deserve More Love Some must trys in Bangalore. Please add some of your own so that I can grow more wider. 1. Fatty Bao - Malaysian chicken ramen, chilli crab \u0026 prawn bao 2. Mangalore Kitchen (indiranagar) - boneless masala fish, crab soup, fish thali, prawns ghee …",
+          "rating": 5,
+          "overall": 2,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "very simple \u0026 good veg tiffins, definitely try kharabath and filter coffee",
+              "gloss_en": "very simple and good veg tiffins, definitely try kharabath and filter coffee"
+            },
+            "value": null
+          },
+          "evidence_quote": "Brahmins coffee bar (rangarao road)  -  very simple \u0026 good veg tiffins, definitely try kharabath and filter coffee",
+          "gloss_en": "Brahmins Coffee Bar on Rangarao Road: very simple and good veg tiffins, definitely try kharabath and filter coffee",
+          "flags": {
+            "first_hand": false,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.95,
+            "extraction": 0.8,
+            "first_hand": 0.5,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.921
+          },
+          "weight": 0.35,
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "empire-restaurant",
+      "name": "Empire Restaurant",
+      "area": "Shivajinagar",
+      "category": "restaurant",
+      "instagram": "hotelempire",
+      "website": "https://www.hotelempire.in",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 1,
+        "mentions": 1,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": 0,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1xgnht2",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xgnht2/",
+          "posted_at": "2026-10-27T09:05:04Z",
+          "snippet": "Found pieces of chicken in my vegetarian Paneer Rice Bowl at Empire, Bangalore. What action can I take? Hey everyone, I had a really upsetting experience at Empire Restaurant in Bangalore, and I wanted to share it here and ask for some advice. I ordered a **vegetarian Paneer Rice Bowl**, and to my …",
+          "rating": 0,
+          "overall": -2,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": {
+              "score": -2,
+              "quote": "Found pieces of chicken in my vegetarian Paneer Rice Bowl at Empire",
+              "gloss_en": "Found pieces of chicken in my vegetarian Paneer Rice Bowl at Empire"
+            },
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "Found pieces of chicken in my vegetarian Paneer Rice Bowl at Empire, Bangalore.",
+          "gloss_en": "Found chicken in a vegetarian paneer rice bowl ordered at Empire; asks what formal action to take.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.97,
+            "extraction": 0.92,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.921
+          },
+          "weight": 0.247,
+          "duplicate": false
+        },
+        {
+          "id": "1xrjfp7",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xrjfp7/",
+          "posted_at": "2026-11-09T05:29:22Z",
+          "snippet": "Meal box recommendation I am hosting 40 people tomorrow for a seminar at home. Will be arranging lunch for all. Usually we book a caterer who sends food (mostly biryani + starter + sweet + raita etc) and it's served as a buffet. This time I want to explore something different. As I want to remove t…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.7,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.943
+          },
+          "weight": 0.107,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1x085kz",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1x085kz/",
+          "posted_at": "2026-10-07T20:58:59Z",
+          "snippet": "Remembering Iconic Mysore restaurants during early 2000s Hey all, Mysore is like AR Rehman both were in their prime during early 2000s. I recently had a dream of being back as a 5th Std kid again and roaming around \"City\". Thought of making this post to list out the restaurants which was closed as …",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.9,
+            "first_hand": 0.5,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.887
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "shivaji-military-hotel",
+      "name": "Shivaji Military Hotel",
+      "area": "Jayanagar",
+      "category": "restaurant",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 1,
+        "mentions": 1,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": 5,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1wikulp",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wikulp/",
+          "posted_at": "2026-09-17T05:19:10Z",
+          "snippet": "OG Donne Biryani @ Shivaji Military Hotel Finally got the chance to try the \\[Donne Biryani, Rs 250\\] @ \\[Shivaji Military hotel, Shivaji Nagar\\]. Magnificience on a plate",
+          "rating": 5,
+          "overall": 2,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "Magnificience on a plate",
+              "gloss_en": "Magnificience on a plate"
+            },
+            "value": null
+          },
+          "evidence_quote": "Magnificience on a plate",
+          "gloss_en": "Finally tried the Donne Biryani at Shivaji Military Hotel, Shivaji Nagar, and it was magnificent on a plate.",
+          "flags": {
+            "first_hand": true,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.9,
+            "extraction": 0.8,
+            "first_hand": 1,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.853
+          },
+          "weight": 0.614,
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "leon-s",
+      "name": "Leon's",
+      "area": "Jeevan Bima Nagar",
+      "category": "restaurant",
+      "instagram": "leonsindia",
+      "website": "https://www.leons.in",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 1,
+        "mentions": 1,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": 1.25,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1wjnl6x",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wjnl6x/",
+          "posted_at": "2026-09-18T11:27:11Z",
+          "snippet": "suggestion for best smash burgers I used to like leons og smash burgers but they changed the menu now its so disappointing. Suggest some good smash burgers places but which doesn't burn a hole in my pocket. Like actual good smash burgers with sauce and pickles and stuff and not a sasta wannabe one",
+          "rating": 1.25,
+          "overall": -1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": -1,
+              "quote": "I used to like leons og smash burgers but they changed the menu now its so disappointing",
+              "gloss_en": "used to like their original smash burgers but the menu changed and it's disappointing now"
+            },
+            "value": null
+          },
+          "evidence_quote": "I used to like leons og smash burgers but they changed the menu now its so disappointing",
+          "gloss_en": "I used to like Leon's original smash burgers but they changed the menu and now it is disappointing; asking for affordable smash burger recommendations.",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.855
+          },
+          "weight": 0.124,
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "karavalli",
+      "name": "Karavalli",
+      "area": "Residency Road",
+      "category": "restaurant",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 1,
+        "mentions": 1,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": 5,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1xgmljc",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xgmljc/",
+          "posted_at": "2026-10-27T08:05:50Z",
+          "snippet": "Good Food Places in Bangalore That Deserve More Love Some must trys in Bangalore. Please add some of your own so that I can grow more wider. 1. Fatty Bao - Malaysian chicken ramen, chilli crab \u0026 prawn bao 2. Mangalore Kitchen (indiranagar) - boneless masala fish, crab soup, fish thali, prawns ghee …",
+          "rating": 5,
+          "overall": 1,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": {
+              "score": 2,
+              "quote": "21. Karavalli  -  very good sea food",
+              "gloss_en": "very good seafood"
+            },
+            "value": null
+          },
+          "evidence_quote": "21. Karavalli  -  very good sea food",
+          "gloss_en": "Karavalli is listed among good food places, described as having very good seafood.",
+          "flags": {
+            "first_hand": false,
+            "is_question": false,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.57,
+            "extraction": 0.8,
+            "first_hand": 0.5,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.921
+          },
+          "weight": 0.21,
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "mtr",
+      "name": "MTR",
+      "area": "Lalbagh Road",
+      "category": "restaurant",
+      "website": "https://mavallitiffinrooms.com",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1ygnmq1",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1ygnmq1/",
+          "posted_at": "2026-12-09T11:13:52Z",
+          "snippet": "Cousin visiting from Gurgaon. Where do I take him for the Bangalore food experience? My cousin is coming down from Gurgaon and wants to experience Bangalore's food scene. Trying to put together a list that does the city justice. A few places I have in mind: \\- Beyondburg \\- MTR \\- Vidyarthi Bhavan …",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.51,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.999
+          },
+          "weight": 0.122,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wutidg",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wutidg/",
+          "posted_at": "2026-10-01T07:55:47Z",
+          "snippet": "Need recommendations Folks I need your recommendation for food places! These are the places I have already visited (cafes to restaurants): 1. Pizza 4Ps 2. Aago Momo 3. Cafe Anama 4. Meghana Foods 5. Vidhyarthi Bhavan 6. Maffei Kitchen 7. Corner House 8. Mathuradhaa tikki Golgappe 9. Natraj Chole 10…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0,
+            "extraction": 0.7,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.876
+          },
+          "weight": 0,
+          "excluded": "not about this restaurant",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "vidyarthi-bhavan",
+      "name": "Vidyarthi Bhavan",
+      "area": "Basavanagudi",
+      "category": "restaurant",
+      "instagram": "vidyarthibhavan",
+      "website": "https://www.vidyarthibhavan.in",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1ygnmq1",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1ygnmq1/",
+          "posted_at": "2026-12-09T11:13:52Z",
+          "snippet": "Cousin visiting from Gurgaon. Where do I take him for the Bangalore food experience? My cousin is coming down from Gurgaon and wants to experience Bangalore's food scene. Trying to put together a list that does the city justice. A few places I have in mind: \\- Beyondburg \\- MTR \\- Vidyarthi Bhavan …",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.9,
+            "extraction": 0.8,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.999
+          },
+          "weight": 0.216,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1wutidg",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wutidg/",
+          "posted_at": "2026-10-01T07:55:47Z",
+          "snippet": "Need recommendations Folks I need your recommendation for food places! These are the places I have already visited (cafes to restaurants): 1. Pizza 4Ps 2. Aago Momo 3. Cafe Anama 4. Meghana Foods 5. Vidhyarthi Bhavan 6. Maffei Kitchen 7. Corner House 8. Mathuradhaa tikki Golgappe 9. Natraj Chole 10…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.85,
+            "extraction": 0.7,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.876
+          },
+          "weight": 0.156,
+          "excluded": "no opinion",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "koshy-s",
+      "name": "Koshy's",
+      "area": "St Mark's Road",
+      "category": "restaurant",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": null
+    },
+    {
+      "slug": "airlines-hotel",
+      "name": "Airlines Hotel",
+      "area": "Lavelle Road",
+      "category": "restaurant",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": null
+    },
+    {
+      "slug": "taaza-thindi",
+      "name": "Taaza Thindi",
+      "area": "Jayanagar",
+      "category": "restaurant",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1wutidg",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1wutidg/",
+          "posted_at": "2026-10-01T07:55:47Z",
+          "snippet": "Need recommendations Folks I need your recommendation for food places! These are the places I have already visited (cafes to restaurants): 1. Pizza 4Ps 2. Aago Momo 3. Cafe Anama 4. Meghana Foods 5. Vidhyarthi Bhavan 6. Maffei Kitchen 7. Corner House 8. Mathuradhaa tikki Golgappe 9. Natraj Chole 10…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": true,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.9,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.876
+          },
+          "weight": 0.201,
+          "excluded": "no opinion",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "veena-stores",
+      "name": "Veena Stores",
+      "area": "Malleshwaram",
+      "category": "restaurant",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": null
+    },
+    {
+      "slug": "hotel-fanoos",
+      "name": "Hotel Fanoos",
+      "area": "Richmond Town",
+      "category": "restaurant",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": null
+    },
+    {
+      "slug": "byg-brewski",
+      "name": "Byg Brewski",
+      "area": "Hennur",
+      "category": "pub",
+      "instagram": "bygbrewski",
+      "website": "https://www.bygbrewski.com",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": null
+    },
+    {
+      "slug": "third-wave-coffee",
+      "name": "Third Wave Coffee",
+      "area": "Koramangala",
+      "category": "cafe",
+      "instagram": "thirdwavecoffeeindia",
+      "website": "https://thirdwavecoffee.in",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": [
+        {
+          "id": "1xxsx2b",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1xxsx2b/",
+          "posted_at": "2026-11-16T15:54:21Z",
+          "snippet": "Help out a lactose intolerant girlie with cold coffee recommendations Hey, so this is exactly as the title says. I am lactose intolerant. And not the cute, mildly uncomfortable kind. I’m talking about the kind where one sip of milk and my digestive system declares independence, launches a military …",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "Third Wave Coffee, Paris Panini, or homemade coffee usually does the job.",
+          "gloss_en": "Third Wave Coffee, Paris Panini, or homemade coffee usually does the job.",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.9,
+            "extraction": 0.85,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.957
+          },
+          "weight": 0.22,
+          "excluded": "no opinion",
+          "duplicate": false
+        },
+        {
+          "id": "1ydnqhz",
+          "subreddit": "bangalorefoodies",
+          "url": "https://www.reddit.com/r/bangalorefoodies/comments/1ydnqhz/",
+          "posted_at": "2026-12-05T17:50:24Z",
+          "snippet": "Suggest me a best coffee shop in bangalore \u0026#x200B; Meeting my old school friends tomorrow after 3 years, and since we're all coffee lovers, I want to take them to a really good coffee spot in Bangalore! Looking for recommendations for the best iced coffee in the city. One request: Please avoid fra…",
+          "rating": null,
+          "overall": null,
+          "aspects": {
+            "ambience": null,
+            "consistency": null,
+            "quality": null,
+            "service": null,
+            "taste": null,
+            "value": null
+          },
+          "evidence_quote": "",
+          "gloss_en": "",
+          "flags": {
+            "first_hand": false,
+            "is_question": true,
+            "language": "en",
+            "promo_reason": "",
+            "promotional": false,
+            "sarcasm": false,
+            "transliterated": false
+          },
+          "factors": {
+            "resolution": 0.54,
+            "extraction": 0.9,
+            "first_hand": 0.3,
+            "promo": 1,
+            "duplicate": 1,
+            "author_cap": 1,
+            "recency": 0.992
+          },
+          "weight": 0.145,
+          "excluded": "no opinion",
+          "duplicate": false
+        }
+      ]
+    },
+    {
+      "slug": "nandhini-deluxe",
+      "name": "Nandhini Deluxe",
+      "area": "Jayanagar",
+      "category": "restaurant",
+      "result": {
+        "score": null,
+        "low": null,
+        "high": null,
+        "raw": null,
+        "n_eff": 0,
+        "mentions": 0,
+        "badge": "not enough data"
+      },
+      "aspects": {
+        "ambience": null,
+        "consistency": null,
+        "quality": null,
+        "service": null,
+        "taste": null,
+        "value": null
+      },
+      "mentions": null
+    }
+  ],
+  "sources": [
+    "r/bangalorefoodies (1700 posts, 2026-08-17 to 2026-12-09)"
+  ]
+}

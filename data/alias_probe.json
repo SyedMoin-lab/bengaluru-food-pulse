@@ -1,0 +1,1953 @@
+{
+  "checked_at": "2026-12-09T20:46:21.9256116Z",
+  "after": "2023-12-10",
+  "note": "Post counts (title and selftext) from the Arctic Shift aggregate endpoint. Comment text search times out on windows longer than about a month, so comments are not counted here. r/bangalore is asked in one-year windows (longer windows time out).",
+  "subreddits": {
+    "BangaloreFood": true,
+    "bangalore": true,
+    "bangalorefoodies": true
+  },
+  "rows": [
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": false,
+      "query": "\"Meghana Foods\" OR \"Meghanas\" OR \"Meghana's\" OR \"Meghana biryani\" OR \"Megana Foods\" OR \"Meghna Foods\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 40
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": false,
+      "query": "\"Meghana Foods\" OR \"Meghanas\" OR \"Meghana's\" OR \"Meghana biryani\" OR \"Megana Foods\" OR \"Meghna Foods\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 29
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": false,
+      "query": "\"Meghana Foods\" OR \"Meghanas\" OR \"Meghana's\" OR \"Meghana biryani\" OR \"Megana Foods\" OR \"Meghna Foods\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 35
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": false,
+      "query": "\"Meghana Foods\" OR \"Meghanas\" OR \"Meghana's\" OR \"Meghana biryani\" OR \"Megana Foods\" OR \"Meghna Foods\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 23
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": false,
+      "query": "\"Meghana Foods\" OR \"Meghanas\" OR \"Meghana's\" OR \"Meghana biryani\" OR \"Megana Foods\" OR \"Meghna Foods\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": true,
+      "query": "\"Meghana\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": true,
+      "query": "\"Meghana\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 28
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": true,
+      "query": "\"Meghana\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": true,
+      "query": "\"Meghana\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 23
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "ambiguous": true,
+      "query": "\"Meghana\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": false,
+      "query": "\"Mavalli Tiffin Rooms\" OR \"Mavalli Tiffin Room\" OR \"MTR 1924\" OR \"MTR Lalbagh\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": false,
+      "query": "\"Mavalli Tiffin Rooms\" OR \"Mavalli Tiffin Room\" OR \"MTR 1924\" OR \"MTR Lalbagh\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": false,
+      "query": "\"Mavalli Tiffin Rooms\" OR \"Mavalli Tiffin Room\" OR \"MTR 1924\" OR \"MTR Lalbagh\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": false,
+      "query": "\"Mavalli Tiffin Rooms\" OR \"Mavalli Tiffin Room\" OR \"MTR 1924\" OR \"MTR Lalbagh\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": false,
+      "query": "\"Mavalli Tiffin Rooms\" OR \"Mavalli Tiffin Room\" OR \"MTR 1924\" OR \"MTR Lalbagh\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": true,
+      "query": "\"MTR\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 21
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": true,
+      "query": "\"MTR\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": true,
+      "query": "\"MTR\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": true,
+      "query": "\"MTR\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "MTR",
+      "ambiguous": true,
+      "query": "\"MTR\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Vidyarthi Bhavan",
+      "ambiguous": false,
+      "query": "\"Vidyarthi Bhavan\" OR \"Vidyarthi Bhavana\" OR \"Vidyarthi Bhawan\" OR \"Vidhyarthi Bhavan\" OR \"Vidyardhi Bhavan\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Vidyarthi Bhavan",
+      "ambiguous": false,
+      "query": "\"Vidyarthi Bhavan\" OR \"Vidyarthi Bhavana\" OR \"Vidyarthi Bhawan\" OR \"Vidhyarthi Bhavan\" OR \"Vidyardhi Bhavan\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Vidyarthi Bhavan",
+      "ambiguous": false,
+      "query": "\"Vidyarthi Bhavan\" OR \"Vidyarthi Bhavana\" OR \"Vidyarthi Bhawan\" OR \"Vidhyarthi Bhavan\" OR \"Vidyardhi Bhavan\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 4
+    },
+    {
+      "restaurant": "Vidyarthi Bhavan",
+      "ambiguous": false,
+      "query": "\"Vidyarthi Bhavan\" OR \"Vidyarthi Bhavana\" OR \"Vidyarthi Bhawan\" OR \"Vidhyarthi Bhavan\" OR \"Vidyardhi Bhavan\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 6
+    },
+    {
+      "restaurant": "Vidyarthi Bhavan",
+      "ambiguous": false,
+      "query": "\"Vidyarthi Bhavan\" OR \"Vidyarthi Bhavana\" OR \"Vidyarthi Bhawan\" OR \"Vidhyarthi Bhavan\" OR \"Vidyardhi Bhavan\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": false,
+      "query": "\"Central Tiffin Room\" OR \"Central Tiffin Rooms\" OR \"Shri Sagar\" OR \"Sri Sagar\" OR \"CTR Malleshwaram\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": false,
+      "query": "\"Central Tiffin Room\" OR \"Central Tiffin Rooms\" OR \"Shri Sagar\" OR \"Sri Sagar\" OR \"CTR Malleshwaram\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 3
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": false,
+      "query": "\"Central Tiffin Room\" OR \"Central Tiffin Rooms\" OR \"Shri Sagar\" OR \"Sri Sagar\" OR \"CTR Malleshwaram\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 1
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": false,
+      "query": "\"Central Tiffin Room\" OR \"Central Tiffin Rooms\" OR \"Shri Sagar\" OR \"Sri Sagar\" OR \"CTR Malleshwaram\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": false,
+      "query": "\"Central Tiffin Room\" OR \"Central Tiffin Rooms\" OR \"Shri Sagar\" OR \"Sri Sagar\" OR \"CTR Malleshwaram\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": true,
+      "query": "\"CTR\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 18
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": true,
+      "query": "\"CTR\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 14
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": true,
+      "query": "\"CTR\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": true,
+      "query": "\"CTR\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 8
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "ambiguous": true,
+      "query": "\"CTR\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": false,
+      "query": "\"The Rameshwaram Cafe\" OR \"Rameshwaram Cafe\" OR \"Rameswaram Cafe\" OR \"Rameshwaram Caffe\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 115
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": false,
+      "query": "\"The Rameshwaram Cafe\" OR \"Rameshwaram Cafe\" OR \"Rameswaram Cafe\" OR \"Rameshwaram Caffe\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": false,
+      "query": "\"The Rameshwaram Cafe\" OR \"Rameshwaram Cafe\" OR \"Rameswaram Cafe\" OR \"Rameshwaram Caffe\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 25
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": false,
+      "query": "\"The Rameshwaram Cafe\" OR \"Rameshwaram Cafe\" OR \"Rameswaram Cafe\" OR \"Rameshwaram Caffe\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 23
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": false,
+      "query": "\"The Rameshwaram Cafe\" OR \"Rameshwaram Cafe\" OR \"Rameswaram Cafe\" OR \"Rameshwaram Caffe\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": true,
+      "query": "\"Rameshwaram\" OR \"TRC\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": true,
+      "query": "\"Rameshwaram\" OR \"TRC\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": true,
+      "query": "\"Rameshwaram\" OR \"TRC\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": true,
+      "query": "\"Rameshwaram\" OR \"TRC\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "ambiguous": true,
+      "query": "\"Rameshwaram\" OR \"TRC\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": false,
+      "query": "\"Brahmin's Coffee Bar\" OR \"Brahmins Coffee Bar\" OR \"Brahmins Coffee\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 7
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": false,
+      "query": "\"Brahmin's Coffee Bar\" OR \"Brahmins Coffee Bar\" OR \"Brahmins Coffee\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 0
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": false,
+      "query": "\"Brahmin's Coffee Bar\" OR \"Brahmins Coffee Bar\" OR \"Brahmins Coffee\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": false,
+      "query": "\"Brahmin's Coffee Bar\" OR \"Brahmins Coffee Bar\" OR \"Brahmins Coffee\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": false,
+      "query": "\"Brahmin's Coffee Bar\" OR \"Brahmins Coffee Bar\" OR \"Brahmins Coffee\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": true,
+      "query": "\"Brahmin's\" OR \"BCB\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": true,
+      "query": "\"Brahmin's\" OR \"BCB\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": true,
+      "query": "\"Brahmin's\" OR \"BCB\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 10
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": true,
+      "query": "\"Brahmin's\" OR \"BCB\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "ambiguous": true,
+      "query": "\"Brahmin's\" OR \"BCB\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": false,
+      "query": "\"Empire Restaurant\" OR \"Hotel Empire\" OR \"Empire Hotel\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 6
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": false,
+      "query": "\"Empire Restaurant\" OR \"Hotel Empire\" OR \"Empire Hotel\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 6
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": false,
+      "query": "\"Empire Restaurant\" OR \"Hotel Empire\" OR \"Empire Hotel\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": false,
+      "query": "\"Empire Restaurant\" OR \"Hotel Empire\" OR \"Empire Hotel\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 1
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": false,
+      "query": "\"Empire Restaurant\" OR \"Hotel Empire\" OR \"Empire Hotel\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": true,
+      "query": "\"Empire\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 28
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": true,
+      "query": "\"Empire\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": true,
+      "query": "\"Empire\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 26
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": true,
+      "query": "\"Empire\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "ambiguous": true,
+      "query": "\"Empire\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": false,
+      "query": "\"Truffles Koramangala\" OR \"Truffles St Marks\" OR \"Truffles burger\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 1
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": false,
+      "query": "\"Truffles Koramangala\" OR \"Truffles St Marks\" OR \"Truffles burger\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": false,
+      "query": "\"Truffles Koramangala\" OR \"Truffles St Marks\" OR \"Truffles burger\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": false,
+      "query": "\"Truffles Koramangala\" OR \"Truffles St Marks\" OR \"Truffles burger\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 3
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": false,
+      "query": "\"Truffles Koramangala\" OR \"Truffles St Marks\" OR \"Truffles burger\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": true,
+      "query": "\"Truffles\" OR \"Truffels\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 24
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": true,
+      "query": "\"Truffles\" OR \"Truffels\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": true,
+      "query": "\"Truffles\" OR \"Truffels\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 14
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": true,
+      "query": "\"Truffles\" OR \"Truffels\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 35
+    },
+    {
+      "restaurant": "Truffles",
+      "ambiguous": true,
+      "query": "\"Truffles\" OR \"Truffels\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": false,
+      "query": "\"Toit Brewpub\" OR \"Toit Indiranagar\" OR \"Toit Brewery\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 6
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": false,
+      "query": "\"Toit Brewpub\" OR \"Toit Indiranagar\" OR \"Toit Brewery\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": false,
+      "query": "\"Toit Brewpub\" OR \"Toit Indiranagar\" OR \"Toit Brewery\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 1
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": false,
+      "query": "\"Toit Brewpub\" OR \"Toit Indiranagar\" OR \"Toit Brewery\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": false,
+      "query": "\"Toit Brewpub\" OR \"Toit Indiranagar\" OR \"Toit Brewery\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": true,
+      "query": "\"Toit\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 19
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": true,
+      "query": "\"Toit\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": true,
+      "query": "\"Toit\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 8
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": true,
+      "query": "\"Toit\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 6
+    },
+    {
+      "restaurant": "Toit",
+      "ambiguous": true,
+      "query": "\"Toit\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": false,
+      "query": "\"Nagarjuna Restaurant\" OR \"Nagarjuna Residency Road\" OR \"Nagarjuna meals\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": false,
+      "query": "\"Nagarjuna Restaurant\" OR \"Nagarjuna Residency Road\" OR \"Nagarjuna meals\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": false,
+      "query": "\"Nagarjuna Restaurant\" OR \"Nagarjuna Residency Road\" OR \"Nagarjuna meals\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": false,
+      "query": "\"Nagarjuna Restaurant\" OR \"Nagarjuna Residency Road\" OR \"Nagarjuna meals\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": false,
+      "query": "\"Nagarjuna Restaurant\" OR \"Nagarjuna Residency Road\" OR \"Nagarjuna meals\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": true,
+      "query": "\"Nagarjuna's\" OR \"Nagarjuna\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": true,
+      "query": "\"Nagarjuna's\" OR \"Nagarjuna\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 8
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": true,
+      "query": "\"Nagarjuna's\" OR \"Nagarjuna\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 11
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": true,
+      "query": "\"Nagarjuna's\" OR \"Nagarjuna\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "ambiguous": true,
+      "query": "\"Nagarjuna's\" OR \"Nagarjuna\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": false,
+      "query": "\"Koshy's\" OR \"Koshys\" OR \"Koshy's Parade Cafe\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": false,
+      "query": "\"Koshy's\" OR \"Koshys\" OR \"Koshy's Parade Cafe\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": false,
+      "query": "\"Koshy's\" OR \"Koshys\" OR \"Koshy's Parade Cafe\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 1
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": false,
+      "query": "\"Koshy's\" OR \"Koshys\" OR \"Koshy's Parade Cafe\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": false,
+      "query": "\"Koshy's\" OR \"Koshys\" OR \"Koshy's Parade Cafe\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": true,
+      "query": "\"Koshy\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 3
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": true,
+      "query": "\"Koshy\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 5
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": true,
+      "query": "\"Koshy\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": true,
+      "query": "\"Koshy\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Koshy's",
+      "ambiguous": true,
+      "query": "\"Koshy\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": false,
+      "query": "\"Corner House Ice Creams\" OR \"Corner House Ice Cream\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": false,
+      "query": "\"Corner House Ice Creams\" OR \"Corner House Ice Cream\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 1
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": false,
+      "query": "\"Corner House Ice Creams\" OR \"Corner House Ice Cream\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": false,
+      "query": "\"Corner House Ice Creams\" OR \"Corner House Ice Cream\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": false,
+      "query": "\"Corner House Ice Creams\" OR \"Corner House Ice Cream\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": true,
+      "query": "\"Corner House\" OR \"Cornerhouse\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": true,
+      "query": "\"Corner House\" OR \"Cornerhouse\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 10
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": true,
+      "query": "\"Corner House\" OR \"Cornerhouse\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": true,
+      "query": "\"Corner House\" OR \"Cornerhouse\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 15
+    },
+    {
+      "restaurant": "Corner House",
+      "ambiguous": true,
+      "query": "\"Corner House\" OR \"Cornerhouse\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": false,
+      "query": "\"Airlines Hotel\" OR \"Hotel Airlines\" OR \"Airlines restaurant\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": false,
+      "query": "\"Airlines Hotel\" OR \"Hotel Airlines\" OR \"Airlines restaurant\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": false,
+      "query": "\"Airlines Hotel\" OR \"Hotel Airlines\" OR \"Airlines restaurant\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 5
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": false,
+      "query": "\"Airlines Hotel\" OR \"Hotel Airlines\" OR \"Airlines restaurant\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": false,
+      "query": "\"Airlines Hotel\" OR \"Hotel Airlines\" OR \"Airlines restaurant\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": true,
+      "query": "\"Airlines\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": true,
+      "query": "\"Airlines\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": true,
+      "query": "\"Airlines\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 28
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": true,
+      "query": "\"Airlines\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "ambiguous": true,
+      "query": "\"Airlines\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": false,
+      "query": "\"Shivaji Military Hotel\" OR \"Shivaji Military\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 3
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": false,
+      "query": "\"Shivaji Military Hotel\" OR \"Shivaji Military\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": false,
+      "query": "\"Shivaji Military Hotel\" OR \"Shivaji Military\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 1
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": false,
+      "query": "\"Shivaji Military Hotel\" OR \"Shivaji Military\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 2
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": false,
+      "query": "\"Shivaji Military Hotel\" OR \"Shivaji Military\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": true,
+      "query": "\"Shivaji Hotel\" OR \"SMH\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": true,
+      "query": "\"Shivaji Hotel\" OR \"SMH\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": true,
+      "query": "\"Shivaji Hotel\" OR \"SMH\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": true,
+      "query": "\"Shivaji Hotel\" OR \"SMH\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "ambiguous": true,
+      "query": "\"Shivaji Hotel\" OR \"SMH\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": false,
+      "query": "\"Leon's\" OR \"Leon Grill\" OR \"Leon's Grill\" OR \"Leons Burgers\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": false,
+      "query": "\"Leon's\" OR \"Leon Grill\" OR \"Leon's Grill\" OR \"Leons Burgers\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": false,
+      "query": "\"Leon's\" OR \"Leon Grill\" OR \"Leon's Grill\" OR \"Leons Burgers\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": false,
+      "query": "\"Leon's\" OR \"Leon Grill\" OR \"Leon's Grill\" OR \"Leons Burgers\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 7
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": false,
+      "query": "\"Leon's\" OR \"Leon Grill\" OR \"Leon's Grill\" OR \"Leons Burgers\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": true,
+      "query": "\"Leons\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": true,
+      "query": "\"Leons\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": 3
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": true,
+      "query": "\"Leons\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": true,
+      "query": "\"Leons\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 7
+    },
+    {
+      "restaurant": "Leon's",
+      "ambiguous": true,
+      "query": "\"Leons\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Taaza Thindi",
+      "ambiguous": false,
+      "query": "\"Taaza Thindi\" OR \"Taza Thindi\" OR \"Thaaza Thindi\" OR \"Taaza Tindi\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Taaza Thindi",
+      "ambiguous": false,
+      "query": "\"Taaza Thindi\" OR \"Taza Thindi\" OR \"Thaaza Thindi\" OR \"Taaza Tindi\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Taaza Thindi",
+      "ambiguous": false,
+      "query": "\"Taaza Thindi\" OR \"Taza Thindi\" OR \"Thaaza Thindi\" OR \"Taaza Tindi\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Taaza Thindi",
+      "ambiguous": false,
+      "query": "\"Taaza Thindi\" OR \"Taza Thindi\" OR \"Thaaza Thindi\" OR \"Taaza Tindi\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Taaza Thindi",
+      "ambiguous": false,
+      "query": "\"Taaza Thindi\" OR \"Taza Thindi\" OR \"Thaaza Thindi\" OR \"Taaza Tindi\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Veena Stores",
+      "ambiguous": false,
+      "query": "\"Veena Stores\" OR \"Veena Store\" OR \"Veena Stores idli\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Veena Stores",
+      "ambiguous": false,
+      "query": "\"Veena Stores\" OR \"Veena Store\" OR \"Veena Stores idli\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Veena Stores",
+      "ambiguous": false,
+      "query": "\"Veena Stores\" OR \"Veena Store\" OR \"Veena Stores idli\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Veena Stores",
+      "ambiguous": false,
+      "query": "\"Veena Stores\" OR \"Veena Store\" OR \"Veena Stores idli\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 1
+    },
+    {
+      "restaurant": "Veena Stores",
+      "ambiguous": false,
+      "query": "\"Veena Stores\" OR \"Veena Store\" OR \"Veena Stores idli\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": false,
+      "query": "\"Hotel Fanoos\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": false,
+      "query": "\"Hotel Fanoos\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": false,
+      "query": "\"Hotel Fanoos\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 1
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": false,
+      "query": "\"Hotel Fanoos\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": false,
+      "query": "\"Hotel Fanoos\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": true,
+      "query": "\"Fanoos\" OR \"Fanous\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": true,
+      "query": "\"Fanoos\" OR \"Fanous\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": true,
+      "query": "\"Fanoos\" OR \"Fanous\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": true,
+      "query": "\"Fanoos\" OR \"Fanous\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "ambiguous": true,
+      "query": "\"Fanoos\" OR \"Fanous\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": false,
+      "query": "\"Karavalli Taj\" OR \"Karavalli Vivanta\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": 0
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": false,
+      "query": "\"Karavalli Taj\" OR \"Karavalli Vivanta\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": false,
+      "query": "\"Karavalli Taj\" OR \"Karavalli Vivanta\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": false,
+      "query": "\"Karavalli Taj\" OR \"Karavalli Vivanta\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": false,
+      "query": "\"Karavalli Taj\" OR \"Karavalli Vivanta\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": true,
+      "query": "\"Karavalli\" OR \"Karavali\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": true,
+      "query": "\"Karavalli\" OR \"Karavali\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": true,
+      "query": "\"Karavalli\" OR \"Karavali\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 4
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": true,
+      "query": "\"Karavalli\" OR \"Karavali\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 2
+    },
+    {
+      "restaurant": "Karavalli",
+      "ambiguous": true,
+      "query": "\"Karavalli\" OR \"Karavali\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": false,
+      "query": "\"Byg Brewski\" OR \"Byg Brewski Brewing Company\" OR \"Big Brewski\" OR \"Big Brewsky\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": false,
+      "query": "\"Byg Brewski\" OR \"Byg Brewski Brewing Company\" OR \"Big Brewski\" OR \"Big Brewsky\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": false,
+      "query": "\"Byg Brewski\" OR \"Byg Brewski Brewing Company\" OR \"Big Brewski\" OR \"Big Brewsky\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": false,
+      "query": "\"Byg Brewski\" OR \"Byg Brewski Brewing Company\" OR \"Big Brewski\" OR \"Big Brewsky\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": false,
+      "query": "\"Byg Brewski\" OR \"Byg Brewski Brewing Company\" OR \"Big Brewski\" OR \"Big Brewsky\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": true,
+      "query": "\"Brewski\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": true,
+      "query": "\"Brewski\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": true,
+      "query": "\"Brewski\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": 1
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": true,
+      "query": "\"Brewski\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 1
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "ambiguous": true,
+      "query": "\"Brewski\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": 0
+    },
+    {
+      "restaurant": "Third Wave Coffee",
+      "ambiguous": false,
+      "query": "\"Third Wave Coffee\" OR \"Third Wave Coffee Roasters\" OR \"3rd Wave Coffee\"",
+      "subreddit": "bangalore",
+      "after": "2023-12-10",
+      "before": "2024-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Third Wave Coffee",
+      "ambiguous": false,
+      "query": "\"Third Wave Coffee\" OR \"Third Wave Coffee Roasters\" OR \"3rd Wave Coffee\"",
+      "subreddit": "bangalore",
+      "after": "2024-12-10",
+      "before": "2025-12-10",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Third Wave Coffee",
+      "ambiguous": false,
+      "query": "\"Third Wave Coffee\" OR \"Third Wave Coffee Roasters\" OR \"3rd Wave Coffee\"",
+      "subreddit": "bangalore",
+      "after": "2025-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Third Wave Coffee",
+      "ambiguous": false,
+      "query": "\"Third Wave Coffee\" OR \"Third Wave Coffee Roasters\" OR \"3rd Wave Coffee\"",
+      "subreddit": "bangalorefoodies",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    },
+    {
+      "restaurant": "Third Wave Coffee",
+      "ambiguous": false,
+      "query": "\"Third Wave Coffee\" OR \"Third Wave Coffee Roasters\" OR \"3rd Wave Coffee\"",
+      "subreddit": "BangaloreFood",
+      "after": "2023-12-10",
+      "before": "",
+      "count": null,
+      "error": "arctic shift could not count this query"
+    }
+  ],
+  "totals": [
+    {
+      "restaurant": "The Rameshwaram Cafe",
+      "distinct": 163,
+      "ambiguous": 0,
+      "unanswered": 6
+    },
+    {
+      "restaurant": "Meghana Foods",
+      "distinct": 127,
+      "ambiguous": 51,
+      "unanswered": 3
+    },
+    {
+      "restaurant": "Empire Restaurant",
+      "distinct": 13,
+      "ambiguous": 54,
+      "unanswered": 4
+    },
+    {
+      "restaurant": "Vidyarthi Bhavan",
+      "distinct": 10,
+      "ambiguous": 0,
+      "unanswered": 3
+    },
+    {
+      "restaurant": "Brahmin's Coffee Bar",
+      "distinct": 7,
+      "ambiguous": 10,
+      "unanswered": 5
+    },
+    {
+      "restaurant": "Toit",
+      "distinct": 7,
+      "ambiguous": 33,
+      "unanswered": 3
+    },
+    {
+      "restaurant": "Leon's",
+      "distinct": 7,
+      "ambiguous": 10,
+      "unanswered": 6
+    },
+    {
+      "restaurant": "Shivaji Military Hotel",
+      "distinct": 6,
+      "ambiguous": 0,
+      "unanswered": 5
+    },
+    {
+      "restaurant": "Airlines Hotel",
+      "distinct": 5,
+      "ambiguous": 28,
+      "unanswered": 7
+    },
+    {
+      "restaurant": "CTR (Shri Sagar)",
+      "distinct": 4,
+      "ambiguous": 40,
+      "unanswered": 5
+    },
+    {
+      "restaurant": "Truffles",
+      "distinct": 4,
+      "ambiguous": 73,
+      "unanswered": 5
+    },
+    {
+      "restaurant": "Koshy's",
+      "distinct": 1,
+      "ambiguous": 8,
+      "unanswered": 4
+    },
+    {
+      "restaurant": "Corner House",
+      "distinct": 1,
+      "ambiguous": 25,
+      "unanswered": 5
+    },
+    {
+      "restaurant": "Veena Stores",
+      "distinct": 1,
+      "ambiguous": 0,
+      "unanswered": 3
+    },
+    {
+      "restaurant": "Hotel Fanoos",
+      "distinct": 1,
+      "ambiguous": 0,
+      "unanswered": 5
+    },
+    {
+      "restaurant": "MTR",
+      "distinct": 0,
+      "ambiguous": 21,
+      "unanswered": 8
+    },
+    {
+      "restaurant": "Nagarjuna",
+      "distinct": 0,
+      "ambiguous": 19,
+      "unanswered": 5
+    },
+    {
+      "restaurant": "Taaza Thindi",
+      "distinct": 0,
+      "ambiguous": 0,
+      "unanswered": 5
+    },
+    {
+      "restaurant": "Karavalli",
+      "distinct": 0,
+      "ambiguous": 6,
+      "unanswered": 4
+    },
+    {
+      "restaurant": "Byg Brewski",
+      "distinct": 0,
+      "ambiguous": 2,
+      "unanswered": 7
+    },
+    {
+      "restaurant": "Third Wave Coffee",
+      "distinct": 0,
+      "ambiguous": 0,
+      "unanswered": 5
+    }
+  ]
+}

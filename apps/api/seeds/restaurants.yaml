@@ -1,0 +1,252 @@
+# Candidate Bengaluru restaurants. The phase 1 Arctic Shift probe keeps the
+# 20-25 with the most real mentions (see docs/PROGRESS.md).
+#
+# area: a locality in regions.yaml (the flagship or best-known outlet).
+# instagram: only handles verified from the restaurant's own website
+#   (checked 2026-12-10); null when no official source names one.
+# aliases: every way people write the name.
+#   kind: name | nickname | abbreviation | misspelling | transliteration
+#   needs_context: true when the alias is also an ordinary word, a person's
+#     name, a brand or a place (Empire, Toit, Truffles, Corner House, MTR...).
+#     Such a match counts only with food words, an area name or restaurant
+#     terms nearby, or after LLM disambiguation.
+#   script: latin (default), kannada or devanagari.
+- name: Meghana Foods
+  area: Koramangala
+  category: restaurant
+  website: https://www.meghanafoods.in
+  instagram: meghana.foods
+  aliases:
+    - {alias: Meghana Foods, kind: name}
+    - {alias: Meghanas, kind: nickname}
+    - {alias: "Meghana's", kind: nickname}
+    - {alias: Meghana biryani, kind: nickname}
+    - {alias: Meghana, kind: nickname, needs_context: true}
+    - {alias: Megana Foods, kind: misspelling}
+    - {alias: Meghna Foods, kind: misspelling}
+    - {alias: ಮೇಘನಾ ಫುಡ್ಸ್, kind: transliteration, script: kannada}
+    - {alias: मेघना फूड्स, kind: transliteration, script: devanagari}
+
+- name: MTR
+  area: Lalbagh Road
+  category: restaurant
+  website: https://mavallitiffinrooms.com
+  aliases:
+    - {alias: Mavalli Tiffin Rooms, kind: name}
+    - {alias: Mavalli Tiffin Room, kind: misspelling}
+    - {alias: MTR 1924, kind: nickname}
+    - {alias: MTR Lalbagh, kind: nickname}
+    - {alias: MTR, kind: abbreviation, needs_context: true}
+    - {alias: ಮಾವಳ್ಳಿ ಟಿಫಿನ್ ರೂಮ್ಸ್, kind: transliteration, script: kannada}
+
+- name: Vidyarthi Bhavan
+  area: Basavanagudi
+  category: restaurant
+  website: https://www.vidyarthibhavan.in
+  instagram: vidyarthibhavan
+  aliases:
+    - {alias: Vidyarthi Bhavan, kind: name}
+    - {alias: Vidyarthi Bhavana, kind: transliteration}
+    - {alias: Vidyarthi Bhawan, kind: transliteration}
+    - {alias: Vidhyarthi Bhavan, kind: misspelling}
+    - {alias: Vidyardhi Bhavan, kind: misspelling}
+    - {alias: ವಿದ್ಯಾರ್ಥಿ ಭವನ, kind: transliteration, script: kannada}
+
+- name: CTR (Shri Sagar)
+  area: Malleshwaram
+  category: restaurant
+  aliases:
+    - {alias: Central Tiffin Room, kind: name}
+    - {alias: Central Tiffin Rooms, kind: misspelling}
+    - {alias: Shri Sagar, kind: name}
+    - {alias: Sri Sagar, kind: transliteration}
+    - {alias: CTR Malleshwaram, kind: nickname}
+    - {alias: CTR, kind: abbreviation, needs_context: true}
+
+- name: The Rameshwaram Cafe
+  area: Indiranagar
+  category: cafe
+  website: https://therameshwaramcafe.org
+  instagram: therameshwaramcafe
+  aliases:
+    - {alias: The Rameshwaram Cafe, kind: name}
+    - {alias: Rameshwaram Cafe, kind: name}
+    - {alias: Rameswaram Cafe, kind: misspelling}
+    - {alias: Rameshwaram Caffe, kind: misspelling}
+    - {alias: Rameshwaram, kind: nickname, needs_context: true}
+    - {alias: TRC, kind: abbreviation, needs_context: true}
+
+- name: "Brahmin's Coffee Bar"
+  area: Basavanagudi
+  category: cafe
+  aliases:
+    - {alias: "Brahmin's Coffee Bar", kind: name}
+    - {alias: Brahmins Coffee Bar, kind: misspelling}
+    - {alias: Brahmins Coffee, kind: nickname}
+    - {alias: "Brahmin's", kind: nickname, needs_context: true}
+    - {alias: BCB, kind: abbreviation, needs_context: true}
+
+- name: Empire Restaurant
+  area: Shivajinagar
+  category: restaurant
+  website: https://www.hotelempire.in
+  instagram: hotelempire
+  aliases:
+    - {alias: Empire Restaurant, kind: name}
+    - {alias: Hotel Empire, kind: name}
+    - {alias: Empire Hotel, kind: nickname}
+    - {alias: Empire, kind: nickname, needs_context: true}
+
+- name: Truffles
+  area: St Mark's Road
+  category: restaurant
+  website: https://truffles.co.in
+  instagram: truffles.in
+  aliases:
+    - {alias: Truffles Koramangala, kind: nickname}
+    - {alias: Truffles St Marks, kind: nickname}
+    - {alias: Truffles burger, kind: nickname}
+    - {alias: Truffles, kind: name, needs_context: true}
+    - {alias: Truffels, kind: misspelling, needs_context: true}
+
+- name: Toit
+  area: Indiranagar
+  category: pub
+  website: https://www.toit.in
+  instagram: toitbeerco
+  aliases:
+    - {alias: Toit Brewpub, kind: name}
+    - {alias: Toit Indiranagar, kind: nickname}
+    - {alias: Toit Brewery, kind: nickname}
+    - {alias: Toit, kind: name, needs_context: true}
+
+- name: Nagarjuna
+  area: Residency Road
+  category: restaurant
+  website: https://www.nagarjunarestaurants.com
+  aliases:
+    - {alias: Nagarjuna Restaurant, kind: name}
+    - {alias: Nagarjuna Residency Road, kind: nickname}
+    - {alias: "Nagarjuna's", kind: nickname, needs_context: true}
+    - {alias: Nagarjuna, kind: name, needs_context: true}
+    - {alias: Nagarjuna meals, kind: nickname}
+
+- name: "Koshy's"
+  area: St Mark's Road
+  category: restaurant
+  aliases:
+    - {alias: "Koshy's", kind: name}
+    - {alias: Koshys, kind: misspelling}
+    - {alias: "Koshy's Parade Cafe", kind: name}
+    - {alias: Koshy, kind: nickname, needs_context: true}
+
+- name: Corner House
+  area: Residency Road
+  category: dessert
+  website: https://www.cornerhouseicecreams.com
+  instagram: cornerhouseicecreams
+  aliases:
+    - {alias: Corner House Ice Creams, kind: name}
+    - {alias: Corner House Ice Cream, kind: name}
+    - {alias: Corner House, kind: name, needs_context: true}
+    - {alias: Cornerhouse, kind: misspelling, needs_context: true}
+
+- name: Airlines Hotel
+  area: Lavelle Road
+  category: restaurant
+  aliases:
+    - {alias: Airlines Hotel, kind: name}
+    - {alias: Hotel Airlines, kind: name}
+    - {alias: Airlines restaurant, kind: nickname}
+    - {alias: Airlines, kind: nickname, needs_context: true}
+
+- name: Shivaji Military Hotel
+  area: Jayanagar
+  category: restaurant
+  aliases:
+    - {alias: Shivaji Military Hotel, kind: name}
+    - {alias: Shivaji Military, kind: nickname}
+    - {alias: Shivaji Hotel, kind: nickname, needs_context: true}
+    - {alias: SMH, kind: abbreviation, needs_context: true}
+    - {alias: ಶಿವಾಜಿ ಮಿಲಿಟರಿ ಹೋಟೆಲ್, kind: transliteration, script: kannada}
+
+- name: "Leon's"
+  area: Jeevan Bima Nagar
+  category: restaurant
+  website: https://www.leons.in
+  instagram: leonsindia
+  aliases:
+    - {alias: "Leon's", kind: name}
+    - {alias: Leon Grill, kind: name}
+    - {alias: "Leon's Grill", kind: name}
+    - {alias: Leons Burgers, kind: nickname}
+    - {alias: Leons, kind: misspelling, needs_context: true}
+
+- name: Taaza Thindi
+  area: Jayanagar
+  category: restaurant
+  aliases:
+    - {alias: Taaza Thindi, kind: name}
+    - {alias: Taza Thindi, kind: misspelling}
+    - {alias: Thaaza Thindi, kind: transliteration}
+    - {alias: Taaza Tindi, kind: transliteration}
+    - {alias: ತಾಜಾ ತಿಂಡಿ, kind: transliteration, script: kannada}
+
+- name: Veena Stores
+  area: Malleshwaram
+  category: restaurant
+  aliases:
+    - {alias: Veena Stores, kind: name}
+    - {alias: Veena Store, kind: misspelling}
+    - {alias: Veena Stores idli, kind: nickname}
+    - {alias: ವೀಣಾ ಸ್ಟೋರ್ಸ್, kind: transliteration, script: kannada}
+
+- name: Hotel Fanoos
+  area: Richmond Town
+  category: restaurant
+  aliases:
+    - {alias: Hotel Fanoos, kind: name}
+    - {alias: Fanoos, kind: nickname, needs_context: true}
+    - {alias: Fanous, kind: misspelling, needs_context: true}
+
+- name: Karavalli
+  area: Residency Road
+  category: restaurant
+  aliases:
+    - {alias: Karavalli Taj, kind: nickname}
+    - {alias: Karavalli Vivanta, kind: nickname}
+    - {alias: Karavalli, kind: name, needs_context: true}
+    - {alias: Karavali, kind: misspelling, needs_context: true}
+
+- name: Byg Brewski
+  area: Hennur
+  category: pub
+  website: https://www.bygbrewski.com
+  instagram: bygbrewski
+  aliases:
+    - {alias: Byg Brewski, kind: name}
+    - {alias: Byg Brewski Brewing Company, kind: name}
+    - {alias: Big Brewski, kind: misspelling}
+    - {alias: Big Brewsky, kind: misspelling}
+    - {alias: Brewski, kind: nickname, needs_context: true}
+
+- name: Third Wave Coffee
+  area: Koramangala
+  category: cafe
+  website: https://thirdwavecoffee.in
+  instagram: thirdwavecoffeeindia
+  aliases:
+    - {alias: Third Wave Coffee, kind: name}
+    - {alias: Third Wave Coffee Roasters, kind: name}
+    - {alias: 3rd Wave Coffee, kind: misspelling}
+    - {alias: Third Wave, kind: nickname, needs_context: true}
+    - {alias: TWC, kind: abbreviation, needs_context: true}
+
+- name: Nandhini Deluxe
+  area: Jayanagar
+  category: restaurant
+  aliases:
+    - {alias: Nandhini Deluxe, kind: name}
+    - {alias: Nandini Deluxe, kind: misspelling}
+    - {alias: Nandhini Hotel, kind: nickname}
+    - {alias: Nandhini, kind: nickname, needs_context: true}

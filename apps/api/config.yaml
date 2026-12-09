@@ -1,0 +1,68 @@
+# Bengaluru Food Pulse runtime settings. Secrets never go here; they come from .env.
+# Every key is optional: missing keys fall back to config.Default().
+
+timezone: Asia/Kolkata   # budget and quota days are IST days
+
+arctic_shift:
+  base_url: https://arctic-shift.photon-reddit.com
+  min_interval: 3s        # one request every 3s ...
+  max_jitter: 2s          # ... plus 0-2s jitter
+  per_minute: 15
+  daily_cap: 2000         # hard cap per IST day, tracked in quota_usage
+  page_limit: 100
+  comment_trees_per_day: 300
+  refetch_after: 48h      # re-fetch each post once for its final score
+  request_timeout: 60s
+  rate_limit_penalty: 1h  # after a 429, halve the rate for this long
+  backoff: [30s, 2m, 8m]  # on 403 / 5xx
+  failures_before_pause: 3
+  pause_for: 30m
+  pauses_before_stop: 3   # then stopped until the next IST day
+
+instagram:
+  graph_base_url: https://graph.facebook.com
+  graph_version: v27.0    # latest per developers.facebook.com/docs/graph-api/changelog (checked 2026-12-09)
+  calls_per_hour: 200
+  media_limit: 25
+
+incremental:
+  overlap: 1h
+  search_min_new_ratio: 0.10
+  search_low_pages: 2
+  initial_lookback: 168h  # first run of a target without a watermark: 7 days back
+
+queues:
+  fetch: 1
+  process: 8
+  score: 1
+
+priorities:
+  manual: 1               # Run collection button and the collect command
+  backfill: 4             # follow-up comment trees and re-fetches
+
+confidence:
+  priors: {manual: 0.99, alias: 0.90, claude: 0.85, trigram: 0.60}
+  weights:
+    bias: 0.0
+    prior: 1.0
+    similarity: 2.0
+    region: 0.6
+    sources: 0.35
+    agreement: 0.8
+  approve_at: 0.85
+  review_at: 0.50
+  min_trigram_similarity: 0.45
+
+llm:
+  claude_model: claude-haiku-5-5
+  extract_max_tokens: 200
+  claude_timeout: 60s
+  reservation_ttl: 30m
+  batch_poll_every: 2m
+  batch_min_items: 5
+  max_input_chars: 6000
+
+dedup:
+  max_hamming: 3
+  short_text_words: 50
+  short_text_similarity: 0.9

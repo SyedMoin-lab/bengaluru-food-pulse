@@ -1,0 +1,65 @@
+{
+  "data": [
+    {
+      "kind": "t1",
+      "data": {
+        "id": "c1",
+        "author": "alice",
+        "created_utc": 1796800000,
+        "subreddit": "bangalore",
+        "body": "Try the ghee roast dosa at CTR, Malleshwaram.",
+        "score": 42,
+        "link_id": "t3_p1",
+        "parent_id": "t3_p1",
+        "replies": {
+          "kind": "Listing",
+          "data": {
+            "children": [
+              {
+                "kind": "t1",
+                "data": {
+                  "id": "c2",
+                  "author": "bob",
+                  "created_utc": "1796800100",
+                  "subreddit": "bangalore",
+                  "body": "Seconded, go before 9am.",
+                  "score": 7,
+                  "link_id": "t3_p1",
+                  "parent_id": "t1_c1",
+                  "replies": ""
+                }
+              },
+              {
+                "kind": "more",
+                "data": { "count": 3, "children": ["c7", "c8", "c9"] }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c3",
+      "author": "carol",
+      "created_utc": 1796800200,
+      "subreddit": "bangalore",
+      "body": "Vidyarthi Bhavan is better.",
+      "score": 5,
+      "link_id": "t3_p1",
+      "parent_id": "t3_p1",
+      "replies": [
+        {
+          "id": "c4",
+          "author": "[deleted]",
+          "created_utc": 1796800300,
+          "subreddit": "bangalore",
+          "body": "[removed]",
+          "score": 1,
+          "link_id": "t3_p1",
+          "parent_id": "t1_c3"
+        }
+      ]
+    },
+    { "kind": "more", "data": { "count": 12, "children": ["x1"] } }
+  ]
+}

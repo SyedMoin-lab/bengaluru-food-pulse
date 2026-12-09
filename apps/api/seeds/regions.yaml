@@ -1,0 +1,42 @@
+# Region tree: Bengaluru and the localities the seeded restaurants and their
+# reviews mention. Loaded idempotently (matched on parent + lower(name)).
+# Coordinates are approximate centroids and pincodes the common India Post
+# codes; both are matching hints, not survey data. Region matching never
+# creates regions.
+- name: Bengaluru
+  level: city
+  lat: 12.9716
+  lon: 77.5946
+  pincode_prefixes: ["560"]
+  aliases: [Bangalore, BLR, Bengaluru city, Bangalore city, Namma Bengaluru, ಬೆಂಗಳೂರು]
+  children:
+    - {name: Koramangala, level: locality, lat: 12.9352, lon: 77.6245, pincode_prefixes: ["560034", "560095"], aliases: [Kormangala, Koramangala 5th Block, Koramangla]}
+    - {name: Indiranagar, level: locality, lat: 12.9719, lon: 77.6412, pincode_prefixes: ["560038"], aliases: [Indira Nagar, Indiranagar 100 Feet Road, 100ft Road]}
+    - {name: Jayanagar, level: locality, lat: 12.9250, lon: 77.5938, pincode_prefixes: ["560011", "560041", "560069"], aliases: [Jaynagar, Jayanagar 4th Block, Jayanagar 8th Block]}
+    - {name: Basavanagudi, level: locality, lat: 12.9421, lon: 77.5754, pincode_prefixes: ["560004"], aliases: [Basavangudi, Gandhi Bazaar, Gandhi Bazar, DVG Road]}
+    - {name: Malleshwaram, level: locality, lat: 13.0031, lon: 77.5643, pincode_prefixes: ["560003", "560055"], aliases: [Malleswaram, Malleshwaram 8th Cross, Margosa Road]}
+    - {name: Lalbagh Road, level: locality, lat: 12.9558, lon: 77.5848, pincode_prefixes: ["560027"], aliases: [Lalbagh, Mavalli, Lal Bagh Road]}
+    - {name: Shivajinagar, level: locality, lat: 12.9857, lon: 77.6057, pincode_prefixes: ["560051"], aliases: [Shivaji Nagar, Russell Market]}
+    - {name: Residency Road, level: locality, lat: 12.9686, lon: 77.6046, pincode_prefixes: ["560025"], aliases: [Richmond Road]}
+    - {name: St Mark's Road, level: locality, lat: 12.9719, lon: 77.6010, pincode_prefixes: ["560001"], aliases: [St Marks Road, St. Mark's Road, Church Street, MG Road, Brigade Road, Museum Road]}
+    - {name: Lavelle Road, level: locality, lat: 12.9693, lon: 77.5970, pincode_prefixes: ["560001"], aliases: [Lavelle Rd, Vittal Mallya Road]}
+    - {name: Richmond Town, level: locality, lat: 12.9606, lon: 77.6040, pincode_prefixes: ["560025"], aliases: [Johnson Market, Hosur Road]}
+    - {name: Jeevan Bima Nagar, level: locality, lat: 12.9662, lon: 77.6596, pincode_prefixes: ["560075"], aliases: [JB Nagar, Jeevanbhimanagar]}
+    - {name: Hennur, level: locality, lat: 13.0358, lon: 77.6431, pincode_prefixes: ["560043"], aliases: [Hennur Road, Hennur Bagalur Road, Kalyan Nagar]}
+    - {name: HSR Layout, level: locality, lat: 12.9116, lon: 77.6474, pincode_prefixes: ["560102"], aliases: [HSR]}
+    - {name: Whitefield, level: locality, lat: 12.9698, lon: 77.7500, pincode_prefixes: ["560066"], aliases: [ITPL]}
+    - {name: JP Nagar, level: locality, lat: 12.9063, lon: 77.5857, pincode_prefixes: ["560078"], aliases: [J P Nagar, Jayaprakash Nagar]}
+    - {name: BTM Layout, level: locality, lat: 12.9166, lon: 77.6101, pincode_prefixes: ["560076"], aliases: [BTM]}
+    - {name: Frazer Town, level: locality, lat: 12.9986, lon: 77.6150, pincode_prefixes: ["560005"], aliases: [Pulikeshi Nagar, Mosque Road]}
+    - {name: Rajajinagar, level: locality, lat: 12.9915, lon: 77.5560, pincode_prefixes: ["560010"], aliases: [Rajaji Nagar]}
+    - {name: Banashankari, level: locality, lat: 12.9255, lon: 77.5468, pincode_prefixes: ["560050", "560070"], aliases: [BSK]}
+    - {name: VV Puram, level: locality, lat: 12.9490, lon: 77.5726, pincode_prefixes: ["560004"], aliases: [V V Puram, Food Street, VV Puram Food Street]}
+    - {name: Sadashivanagar, level: locality, lat: 13.0068, lon: 77.5813, pincode_prefixes: ["560080"], aliases: [Sadashiv Nagar]}
+    - {name: Ulsoor, level: locality, lat: 12.9817, lon: 77.6286, pincode_prefixes: ["560008"], aliases: [Halasuru]}
+    - {name: Domlur, level: locality, lat: 12.9610, lon: 77.6387, pincode_prefixes: ["560071"]}
+    - {name: Marathahalli, level: locality, lat: 12.9569, lon: 77.7011, pincode_prefixes: ["560037"], aliases: [Marathalli]}
+    - {name: Bellandur, level: locality, lat: 12.9304, lon: 77.6784, pincode_prefixes: ["560103"]}
+    - {name: Electronic City, level: locality, lat: 12.8452, lon: 77.6602, pincode_prefixes: ["560100"], aliases: [E City, Ecity]}
+    - {name: Yeshwanthpur, level: locality, lat: 13.0280, lon: 77.5400, pincode_prefixes: ["560022"], aliases: [Yeshwantpur, Yesvantpur]}
+    - {name: Sarjapur Road, level: locality, lat: 12.9100, lon: 77.6850, pincode_prefixes: ["560035"], aliases: [Sarjapura Road]}
+    - {name: Cunningham Road, level: locality, lat: 12.9882, lon: 77.5946, pincode_prefixes: ["560052"], aliases: [Vasanth Nagar]}
