@@ -1,0 +1,23 @@
+# Seed targets. Only Reddit subreddits are seeded; YouTube channel ids and
+# Instagram handles are added through POST /api/targets (no invented ids).
+# region is a path through the region tree.
+- platform: reddit
+  kind: subreddit
+  value: bangalore
+  region: [India, Karnataka, Bengaluru]
+- platform: reddit
+  kind: subreddit
+  value: bangalorefoodies
+  region: [India, Karnataka, Bengaluru]
+- platform: reddit
+  kind: subreddit
+  value: hyderabad
+  region: [India, Telangana, Hyderabad]
+- platform: reddit
+  kind: subreddit
+  value: Chennai
+  region: [India, Tamil Nadu, Chennai]
+- platform: reddit
+  kind: subreddit
+  value: india
+  region: [India]

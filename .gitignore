@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.turbo/
+*.exe
+*.test
+*.out
+coverage.*
+/apps/api/bin/
+/apps/api/tmp/
+.DS_Store

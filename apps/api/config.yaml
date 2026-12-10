@@ -1,0 +1,110 @@
+# Food Pulse runtime settings. Secrets never go here; they come from .env.
+# Every key is optional: missing keys fall back to config.Default().
+
+schedule:
+  timezone: Asia/Kolkata
+  days: [mon, wed, fri]
+  at: "06:00"
+  reddit_poll_every: 20m
+  catch_up_on_start: true
+  enabled: true
+
+arctic_shift:
+  base_url: https://arctic-shift.photon-reddit.com
+  min_interval: 3s        # one request every 3s ...
+  max_jitter: 2s          # ... plus 0-2s jitter
+  per_minute: 15
+  daily_cap: 2000         # hard cap per IST day, tracked in quota_usage
+  page_limit: 100
+  comment_trees_per_day: 300
+  refetch_after: 48h      # re-fetch each post once for its final score
+  request_timeout: 60s
+  rate_limit_penalty: 1h  # after a 429, halve the rate for this long
+  backoff: [30s, 2m, 8m]  # on 403 / 5xx
+  failures_before_pause: 3
+  pause_for: 30m
+  pauses_before_stop: 3   # then stopped until the next IST day
+
+youtube:
+  base_url: https://www.googleapis.com/youtube/v3
+  daily_units: 10000
+  search_calls_per_day: 100
+  comment_pages_per_video: 1
+  refresh_after: 600h     # 25 days: refresh before the 30-day policy limit
+  max_data_age: 720h      # 30 days: delete what cannot be refreshed
+
+instagram:
+  graph_base_url: https://graph.facebook.com
+  graph_version: v27.0    # latest per developers.facebook.com/docs/graph-api/changelog (checked 2026-12-09)
+  calls_per_hour: 200
+  hashtags_enabled: false # needs Meta App Review
+  media_limit: 25
+
+incremental:
+  overlap: 1h
+  search_min_new_ratio: 0.10
+  search_low_pages: 2
+  initial_lookback: 168h  # first run of a target without a watermark: 7 days back
+
+queues:
+  fetch_youtube: 2
+  fetch_instagram: 1
+  fetch_reddit: 1
+  process: 8
+  enrich_llm: 1
+  enrich_llm_batch: 1
+  maintenance: 1
+
+priorities:
+  prompt: 1
+  schedule: 3
+  backfill: 4
+
+planner:
+  platform_allowlist: [youtube, instagram, reddit]
+  subreddit_allowlist: [bangalore, bangalorefoodies, hyderabad, chennai, india, indianfood, hyderabadfood, chennaifood, mumbai, delhi, pune, kolkata]
+  max_queries: 5
+  max_targets_per_kind: 10
+  max_pages_per_target: 3
+  max_items_per_target: 200
+  max_lookback: 2160h     # 90 days
+  run_cap_usd: 0.10
+
+confidence:
+  priors: {manual: 0.99, alias: 0.90, claude: 0.85, ollama: 0.70, trigram: 0.60}
+  weights:
+    bias: 0.0
+    prior: 1.0
+    similarity: 2.0
+    region: 0.6
+    sources: 0.35
+    agreement: 0.8
+  approve_at: 0.85
+  review_at: 0.50
+  min_trigram_similarity: 0.45
+
+llm:
+  claude_model: claude-haiku-5-5
+  extract_max_tokens: 200
+  plan_max_tokens: 800
+  ollama_timeout: 180s
+  claude_timeout: 60s
+  ollama_low_confidence: 0.60
+  high_value_min_score: 500
+  calibration_sample_rate: 0.02
+  reservation_ttl: 30m
+  batch_poll_every: 2m
+  batch_min_items: 5
+  max_input_chars: 6000
+
+dedup:
+  max_hamming: 3
+  short_text_words: 50
+  short_text_similarity: 0.9
+
+image_proxy:
+  allowed_host_suffixes: [ytimg.com, cdninstagram.com, fbcdn.net, i.redd.it, preview.redd.it]
+  max_bytes: 5242880
+  # The two redd.it hosts are Reddit domains. The server never contacts a
+  # Reddit domain unless this is set to true (owner's decision).
+  allow_reddit_hosts: false

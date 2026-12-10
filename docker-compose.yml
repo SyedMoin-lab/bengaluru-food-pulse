@@ -1,0 +1,36 @@
+name: food-pulse
+
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pulse
+      POSTGRES_PASSWORD: pulse
+      POSTGRES_DB: food_pulse
+      TZ: Asia/Kolkata
+    # Host port 5433, because a native Postgres often already holds 5432.
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pulse -d food_pulse"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  # Optional: start with `docker compose --profile ollama up -d`.
+  # Skip it when a native Ollama already listens on 11434 (the API only needs OLLAMA_URL).
+  ollama:
+    image: ollama/ollama
+    profiles: ["ollama"]
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+
+volumes:
+  pgdata:
+  ollama:

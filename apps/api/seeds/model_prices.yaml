@@ -1,0 +1,16 @@
+# USD per million tokens. Verified 2026-12-09 on
+# https://platform.claude.com/docs/en/about-claude/pricing
+# Haiku 5.5 rows below are for prompts up to 100,000 tokens; prompts over that
+# pay 5x every rate ($0.50 in / $2.50 out / $0.625 5m write / $0.05 read).
+# cache_write is the 5-minute cache write price (1.25x input).
+# Batch API: 50% off input and output.
+- model: claude-haiku-5-5
+  input_per_mtok: 0.10
+  output_per_mtok: 0.50
+  cache_write_per_mtok: 0.125
+  cache_read_per_mtok: 0.01
+  batch_discount: 0.5
+  long_context_threshold: 100000
+  long_context_multiplier: 5
+  source_url: https://platform.claude.com/docs/en/about-claude/pricing
+  verified_on: 2026-12-09
