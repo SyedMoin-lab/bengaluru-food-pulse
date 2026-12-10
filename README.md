@@ -27,7 +27,7 @@ Reddit data comes only from the [Arctic Shift](https://github.com/ArthurHeitmann
    - an 80% interval: the 10th–90th percentile of 1,000 bootstrap resamples;
    - n_eff = (Σw)² / Σw²;
    - a **low evidence** badge below n_eff 5, and **not enough data** (no score) below n_eff 2.
-7. **Export and show.** The command writes `apps/web/public-data/restaurants.json`, with snippets of at most 300 characters, quotes and weights, and no raw dumps. The Next.js site in `apps/web` renders it statically: a ranked list, and a page per restaurant with the interval, aspect means, the mentions used and the ones left out (with the reason).
+7. **Export and show.** The command writes `apps/web/public-data/restaurants.json`, with snippets of at most 300 characters, quotes and weights, and no raw dumps. The Next.js site in `apps/web` renders it statically: a ranked list you can search, filter by category and sort by score, mentions or name, and a page per restaurant with the score interval, an aspect bar chart, and tabs for the mentions used and the ones left out (with the reason and each weight factor).
 
 ## Run it
 

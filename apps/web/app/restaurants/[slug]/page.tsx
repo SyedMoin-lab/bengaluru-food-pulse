@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { AspectChart } from "@/components/aspect-chart";
 import { ScoreBar } from "@/components/score-bar";
 import { PageHeader } from "@/components/shell/app-shell";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { WeightPopover } from "@/components/weight-popover";
 import { ASPECTS, data, fmt, type Mention, restaurantBySlug } from "@/lib/data";
 
@@ -57,29 +59,33 @@ export default async function RestaurantPage({ params }: PageProps<"/restaurants
             <CardTitle>Aspects (0–5)</CardTitle>
           </CardHeader>
           <CardContent>
-            <dl className="grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
-              {ASPECTS.map((a) => (
-                <div className="contents" key={a}>
-                  <dt className="text-muted-foreground capitalize">{a}</dt>
-                  <dd className="text-right tabular-nums">{fmt(r.aspects[a])}</dd>
-                </div>
-              ))}
-            </dl>
+            <AspectChart aspects={r.aspects} mentions={used} />
+            <p className="mt-2 text-muted-foreground text-xs">
+              Tick = neutral (2.5). Count = mentions that rated the aspect.
+            </p>
           </CardContent>
         </Card>
       </div>
-      <h2 className="mt-2 font-semibold">Mentions used ({used.length})</h2>
-      {used.map((m) => (
-        <MentionCard key={m.id} m={m} />
-      ))}
-      {left.length ? (
-        <>
-          <h2 className="mt-2 font-semibold">Left out ({left.length})</h2>
-          {left.map((m) => (
-            <MentionCard key={m.id} m={m} />
-          ))}
-        </>
-      ) : null}
+      <Tabs defaultValue="used">
+        <TabsList>
+          <TabsTrigger value="used">Used ({used.length})</TabsTrigger>
+          <TabsTrigger value="left">Left out ({left.length})</TabsTrigger>
+        </TabsList>
+        <TabsContent className="space-y-2" value="used">
+          {used.length ? (
+            used.map((m) => <MentionCard key={m.id} m={m} />)
+          ) : (
+            <p className="text-muted-foreground text-sm">No mention carried weight.</p>
+          )}
+        </TabsContent>
+        <TabsContent className="space-y-2" value="left">
+          {left.length ? (
+            left.map((m) => <MentionCard key={m.id} m={m} />)
+          ) : (
+            <p className="text-muted-foreground text-sm">Nothing was left out.</p>
+          )}
+        </TabsContent>
+      </Tabs>
     </>
   );
 }

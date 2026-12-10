@@ -1,18 +1,7 @@
-import Link from "next/link";
-
-import { ScoreBar } from "@/components/score-bar";
+import { RestaurantTable } from "@/components/restaurant-table";
 import { PageHeader } from "@/components/shell/app-shell";
-import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from "@/components/ui/table";
-import { ASPECTS, data, fmt } from "@/lib/data";
+import { data } from "@/lib/data";
 
 export default function RestaurantsPage() {
   const c = data.counts;
@@ -28,64 +17,7 @@ export default function RestaurantsPage() {
         <Stat label="Duplicates dropped" value={c.duplicates} />
         <Stat label="City mean (0–5)" value={data.city_mean.toFixed(2)} />
       </div>
-      <Card>
-        <CardContent className="overflow-x-auto p-0">
-          <Table>
-            <TableHeader>
-              <TableRow>
-                <TableHead className="w-10">#</TableHead>
-                <TableHead>Restaurant</TableHead>
-                <TableHead>Score and 80% interval</TableHead>
-                <TableHead className="text-right">n_eff</TableHead>
-                <TableHead className="text-right">Mentions</TableHead>
-                <TableHead>Strongest aspect</TableHead>
-              </TableRow>
-            </TableHeader>
-            <TableBody>
-              {data.restaurants.map((r, i) => {
-                const best = ASPECTS.filter((a) => r.aspects[a] !== null).sort(
-                  (a, b) => (r.aspects[b] ?? 0) - (r.aspects[a] ?? 0),
-                )[0];
-                return (
-                  <TableRow key={r.slug}>
-                    <TableCell className="text-muted-foreground tabular-nums">
-                      {r.result.score === null ? "–" : i + 1}
-                    </TableCell>
-                    <TableCell>
-                      <Link
-                        className="cursor-pointer font-medium hover:underline"
-                        href={`/restaurants/${r.slug}`}
-                      >
-                        {r.name}
-                      </Link>
-                      <div className="text-muted-foreground text-xs">
-                        {r.area} · {r.category}
-                      </div>
-                    </TableCell>
-                    <TableCell>
-                      <div className="flex flex-wrap items-center gap-2">
-                        <ScoreBar result={r.result} />
-                        {r.result.badge === "low evidence" ? (
-                          <Badge variant="outline">low evidence</Badge>
-                        ) : null}
-                      </div>
-                    </TableCell>
-                    <TableCell className="text-right tabular-nums">
-                      {fmt(r.result.n_eff, 1)}
-                    </TableCell>
-                    <TableCell className="text-right tabular-nums">
-                      {r.result.mentions}
-                    </TableCell>
-                    <TableCell className="text-sm">
-                      {best ? `${best} ${fmt(r.aspects[best])}` : "–"}
-                    </TableCell>
-                  </TableRow>
-                );
-              })}
-            </TableBody>
-          </Table>
-        </CardContent>
-      </Card>
+      <RestaurantTable restaurants={data.restaurants} />
       <Card>
         <CardHeader>
           <CardTitle>How the score works</CardTitle>
