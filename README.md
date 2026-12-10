@@ -1,5 +1,9 @@
 # Bengaluru Food Pulse
 
+> **Not licensed for use.** This code is shared only so reviewers can evaluate my take-home submission. All rights reserved: it may not be copied, modified, deployed or used in any product or service without my written permission. See [LICENSE](LICENSE).
+
+The larger platform this take-home was cut from (YouTube, Instagram and Reddit connectors, job queues, matching, dashboard) is on the `full` branch.
+
 Scores Bengaluru restaurants from what people say about them on Reddit, and shows the evidence behind every number: which posts were used, what the model read in each one, and why each post weighs what it does.
 
 Reddit data comes only from the [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) archive API. The code never sends a request to a Reddit domain.
