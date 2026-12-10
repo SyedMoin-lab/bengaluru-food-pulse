@@ -1,14 +1,121 @@
 # Bengaluru Food Pulse
 
-> **Not licensed for use.** This code is shared only so reviewers can evaluate my take-home submission. All rights reserved: it may not be copied, modified, deployed or used in any product or service without my written permission. See [LICENSE](LICENSE).
+> **Disclaimer: please don't use this code or its corpus.** I'm trusting you with the entire codebase and the data it collected so you can evaluate my take-home. Please don't use it, or any part of it, on your own behalf. All rights reserved; see [LICENSE](LICENSE).
 
-The larger platform this take-home was cut from (YouTube, Instagram and Reddit connectors, job queues, matching, dashboard) is on the `full` branch.
+Bengaluru Food Pulse scores Bengaluru restaurants from what people say about them on Reddit, and shows the evidence behind every number: which posts were used, what the model read in each one, and why each post weighs what it does.
 
-Scores Bengaluru restaurants from what people say about them on Reddit, and shows the evidence behind every number: which posts were used, what the model read in each one, and why each post weighs what it does.
+**Branches:** `main` (this one) is the take-home. `full` is the larger platform I cut it from: YouTube, Instagram and Reddit connectors, job queues, region and restaurant matching, and a dashboard.
 
-Reddit data comes only from the [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) archive API. The code never sends a request to a Reddit domain.
+## Scope: what I built in the time I had
+
+I built this under a short deadline and with limited access to AI models and credits, so I chose one complete, working slice (collect → read → weigh → score → show) over many half-built parts. Everything in that slice runs end to end on real data, with tests.
+
+The [full architecture](#full-architecture-planned) below is what I planned. With more time and more AI help I would have built all of it, and if I worked closely with your team I would make this a production-grade application within one to two weeks (see [Roadmap](#roadmap-one-to-two-weeks)).
 
 ## What it does
+
+- **Collects** public Reddit posts about Bengaluru food through the [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) archive API, never reddit.com, within strict rate limits.
+- **Finds** the 22 catalogue restaurants in them by name, nickname, misspelling, and Kannada or Hindi spelling, and skips names that are ordinary words ("Empire", "Toit") unless food is being discussed.
+- **Cleans** the text: drops exact and near duplicates and hashes author names so no username is stored or shown.
+- **Reads** each mention with Claude Haiku: six aspect scores (quality, value, taste, service, ambience, consistency) with quotes, plus flags for sarcasm, promotion, hearsay and questions, in English, Hindi, Kannada or a mix.
+- **Weighs** each mention by how sure the match is, whether the poster ate there, promotion, duplicates, how often one author posts, and how recent it is.
+- **Scores** each restaurant with a weighted mean pulled toward the city average, an 80% range, and an honest "low evidence" or "not enough data" badge.
+- **Shows** it all on a static website: a ranked list you can search, filter and sort, and one page per restaurant with an aspect chart and every mention used or left out, with its weight broken down.
+
+## Architecture (built)
+
+```mermaid
+flowchart LR
+  AS["Arctic Shift API<br/>Reddit archive"] -->|"rate-limited<br/>3 s + jitter, 15/min"| C["Collect<br/>server mentions"]
+  C --> M["Match<br/>aliases + food context"]
+  M --> D["Clean<br/>SHA-256 + simhash dedupe<br/>author hashing"]
+  D --> H["Read<br/>Claude Haiku<br/>structured outputs"]
+  H --> W["Weigh<br/>7 factors"]
+  W --> S["Score<br/>shrinkage + bootstrap"]
+  S --> J["restaurants.json"]
+  J --> N["Next.js static site"]
+  C -.-> K[("data/cache<br/>posts, readings")]
+  H -.-> K
+  C -.-> PG[("Postgres 16<br/>catalogue, rate-limit state,<br/>LLM budget ledger")]
+  H -.-> PG
+```
+
+How it flows: one Go command (`go run ./cmd/server mentions`) runs every stage in order. Posts and model readings are cached, so the run can stop and resume, and a rerun costs nothing. Postgres keeps the restaurant catalogue, the rate-limit state shared by every request, and a ledger that stops Claude calls at $0.50 a day. The command writes one JSON file, and Next.js turns it into static pages at build time, so the public site needs no server and no database.
+
+## Full architecture (planned)
+
+```mermaid
+flowchart TB
+  subgraph SRC["Sources"]
+    R["Reddit via Arctic Shift<br/>posts + comment trees, 3-year backfill"]
+    Y["YouTube Data API<br/>videos + comments"]
+    I["Instagram Graph API<br/>business_discovery + manual CSV"]
+  end
+  subgraph GO["Go API: one binary"]
+    RL["Rate limiter + circuit breaker<br/>per platform"]
+    Q["River job queues on Postgres<br/>fetch · process · enrich · score"]
+    P["Pipeline<br/>sanitize · normalize · hash · simhash"]
+    ER["Entity resolution<br/>alias → pg_trgm fuzzy → Haiku disambiguation"]
+    EX["Extraction<br/>Claude Haiku Batch API, structured outputs"]
+    SC["Scoring<br/>weights · shrinkage · bootstrap"]
+    RS["Reasoning<br/>per-restaurant summary with validated citations"]
+    EV["Evaluation<br/>gold set · precision/recall · macro-F1 · rank stability"]
+  end
+  DB[("Postgres 16<br/>items, mentions, restaurant_scores,<br/>queues, budget ledger")]
+  API["JSON API + live events (SSE)"]
+  subgraph WEB["Next.js"]
+    PUB["Public site<br/>static rankings + evidence"]
+    OPS["Ops dashboard<br/>runs, review queue, mentions explorer, evaluation"]
+  end
+  SRC --> RL --> Q --> P --> ER --> EX --> SC --> RS
+  EX --> EV
+  Q <--> DB
+  SC --> DB
+  DB --> API --> OPS
+  SC --> PUB
+```
+
+| Part | Take-home (`main`) | `full` branch | Still planned |
+|---|---|---|---|
+| Reddit (Arctic Shift) | Posts from the two food subreddits | Posts, plus a comment-tree fetcher | r/bangalore, 3-year backfill, comments in scoring |
+| YouTube | – | Connector | Use in scoring |
+| Instagram | 10 handles, verified on official sites | `business_discovery` connector | Meta token, manual CSV fallback |
+| Rate limits | Per-platform limits, 429 backoff | Token bucket, circuit breaker | – |
+| Jobs | One resumable CLI command | River queues, scheduler | Scheduled refresh in production |
+| Cleaning | Hash + simhash dedupe, author hashing | Full pipeline (sanitize, markdown, normalize) | – |
+| Matching | Alias + model "is it about this place" | Alias + trigram matcher | Haiku disambiguation step |
+| AI reading | Haiku, structured outputs, cached | Ollama + Haiku, crawl planner | Batch API, prompt caching |
+| Scoring | Weights, shrinkage, bootstrap range | – | `restaurant_scores` table |
+| Reasoning | – | – | Summaries with validated citations |
+| Evaluation | – | – | Gold set, precision/recall, macro-F1 |
+| Web | Static public site | Dashboard shell, live events | Ops pages |
+
+## Why Go and Next.js
+
+**Go for the backend.**
+- The work is long-running, rate-limited crawling with many workers. Goroutines and `context` make concurrency, timeouts and clean cancellation simple.
+- One static binary holds the API, the queue workers and the CLI commands. It is easy to deploy and light on memory.
+- Postgres is the only infrastructure: `pgx`, the River queue (jobs live in Postgres, enqueued in the same transaction as the data) and goose migrations. No Redis, no separate queue service.
+- Strong types and fast tests: `go test ./...` runs in seconds, and the config loader rejects unknown keys so a typo can't silently change behaviour.
+- Anthropic ships an official Go SDK, so structured outputs work without hand-written HTTP.
+
+**Next.js for the frontend.**
+- The public view is static: every restaurant page is pre-rendered from one JSON file at build time. It's fast, free to host on a CDN, and has nothing to attack.
+- The same app grows into the ops dashboard (server components, live updates from the Go API over SSE) without a second frontend.
+- TypeScript types mirror the Go JSON, and shadcn/ui gives accessible components with light and dark mode.
+- Every restaurant has its own shareable, indexable URL.
+
+## Production practices already in place
+
+- **Respectful collection:** Arctic Shift only, never Reddit domains; 3 s + jitter between requests, 15 a minute, 2,000 a day; the rate halves for an hour after a 429.
+- **Cost control:** a Postgres budget ledger caps Claude at $0.50 a day; readings are cached by prompt hash, so reruns are free. The last full run cost $0.0124.
+- **Safety with untrusted text:** posts go to the model as JSON-encoded `untrusted_content`, never as instructions; output is forced into a JSON schema; posts that look like prompt injection are logged.
+- **Privacy:** author names are salted hashes and never exported; the site shows snippets of at most 300 characters, not raw dumps.
+- **Honest numbers:** shrinkage toward the city mean, bootstrap ranges, n_eff, and "low evidence" badges instead of false precision.
+- **Reproducibility:** the prompt's SHA-256, the model and the snapshot date are written into the export.
+- **Quality gates:** Go unit tests, Vitest, typecheck, lint and a production build all pass; secrets live only in a git-ignored `.env`.
+
+## How it works, step by step
 
 1. **Catalogue.** 22 Bengaluru restaurants in `apps/api/seeds/restaurants.yaml`, each with an area, a category and its aliases: nicknames, abbreviations, misspellings, and Kannada and Hindi spellings. Names that are also ordinary words (Empire, Toit, Truffles, Corner House, MTR, CTR) are marked `needs_context`. Instagram handles appear only where the restaurant's own website links to them (10 of 22). Each was checked on 10 Dec 2026 by fetching that website and finding the instagram.com link; no request was sent to Instagram: @meghana.foods, @truffles.in, @therameshwaramcafe, @cornerhouseicecreams, @hotelempire, @toitbeerco, @thirdwavecoffeeindia, @leonsindia, @vidyarthibhavan, @bygbrewski. The other 12 have no official site or no link on it, so no handle is shown.
 2. **Collect.** `server mentions` pages newest-first through r/bangalorefoodies and r/BangaloreFood on Arctic Shift. It uses the existing limits: 3 s between requests plus up to 2 s of jitter, 15 a minute, 2,000 a day, and backoff on 429 and on Arctic Shift's "slow down" answers. Aliases are then matched locally as whole words. A match on a `needs_context` alias also needs a food word nearby.
@@ -88,6 +195,22 @@ This is a time-boxed cut of a larger spec. Not done:
 - **Evaluation.** There is no 100-mention gold set or labelling page, and so no precision/recall, macro-F1 versus a lexicon baseline, sarcasm/promo P/R, rank stability or split-half reliability. The numbers above are pipeline counts, not accuracy.
 - **Mentions explorer, evaluation page, Run page and public/local modes.** The site is only the static public view.
 - **`restaurant_scores` table.** Scores live in the exported JSON, not in Postgres.
+
+## Roadmap (one to two weeks)
+
+With one to two weeks working closely with your team, this is how I would make it production-grade:
+
+**Week 1: full corpus and measured accuracy**
+- Backfill three years of r/bangalore and the food subreddits, with comments, through a scheduled crawler that stays inside Arctic Shift's limits.
+- Add the full three-step entity resolution: alias, then pg_trgm fuzzy match, then a Haiku disambiguation call for the hard cases.
+- Move readings to the Batch API with prompt caching to cut cost further.
+- Build a 100-mention gold set with a labelling page, and report precision/recall, macro-F1 against a lexicon baseline, sarcasm and promo detection, and rank stability.
+
+**Week 2: product and operations**
+- Instagram through a Meta token, with a manual CSV fallback, and YouTube from the `full` branch's connector.
+- Per-restaurant summaries with citations that are checked against the stored quotes.
+- Scores stored in Postgres (`restaurant_scores`) and refreshed on a schedule.
+- Deploy the Go API and managed Postgres next to the static site, add the ops dashboard (runs, review queue, mentions explorer, evaluation), and alert on budget and rate-limit trouble.
 
 ## Deploy (not done; steps for the owner)
 
