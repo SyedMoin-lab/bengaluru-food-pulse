@@ -1,8 +1,8 @@
 # Food Pulse: full platform
 
-> **Not licensed for use.** This code is shared only so reviewers can evaluate my take-home submission. All rights reserved: it may not be copied, modified, deployed or used in any product or service without my written permission. See [LICENSE](LICENSE).
+> **Disclaimer: please don't use this code or its corpus.** I'm trusting you with the entire codebase and the data it collects so you can evaluate my take-home. Please don't use it, or any part of it, on your own behalf. All rights reserved; see [LICENSE](LICENSE).
 
-This branch is the larger platform the take-home was cut from. The take-home itself (Bengaluru Food Pulse, with its scores and static site) is on the `main` branch.
+This branch is the larger platform the take-home was cut from. The take-home itself (Bengaluru Food Pulse, with its scores and static site) is on the `main` branch, whose README has the full architecture, the reasons for Go and Next.js, and the roadmap.
 
 Food Pulse collects food and restaurant discussion about Indian cities from YouTube, Instagram and Reddit (Reddit only through the Arctic Shift archive, never reddit.com), turns it into clean items, and links each item to restaurants and regions with a confidence score.
 
